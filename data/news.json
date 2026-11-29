@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-11-29T09:31:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر وكالة الأناضول",
+  "title": "السعودية: اعتراض وتدمير 3 صواريخ باليستية، صباح الأحد",
+  "summary": "أعلن التحالف اعتراض وتدمير 3 صواريخ باليستية أطلقها الحوثيون باتجاه المملكة صباح الأحد.",
+  "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNZVNRX3RqVnQ1d09DTWpKRmpQbmNzSHk2ZWlYUW9saGZFXzVieDJjTXd6YnpKNTV0UU1fWnRrM2RPUlY2TnVla0p5Y1ExN0pmUGlRSThOdXZ6dW5GOHEwS19EdnBVblViVDZVRmJITW1BTVhscnliaThxeEtqZHpuRVlSOWpGTXpPYkpnY3N5VkFfWWtVdGhFWkpCRE15Z0hwa0dmRVAwVS1Ibk9TclhKeDdQbmFvbWVKbG1wU0lDbXRaRGxhYlVXemY2bFZiYVdhQ0ZuX3FkZlJ3dW9SbnlZT05nYzczNTVZemh1LVhCQjl4MVREb1lJd1o0WGV5WS1FS29qWm51aVp4bW5aNi00TGNoWEVoTTVBSEVaR0stVTVDVW80bnprcEVEcXg5N0U1c1h5c2tYcmY2b3FxZkFhRWxOcTl3d1FVQWZqM2pZbC1MMkZOV3VoUmxVQU9yemcwanQxZ3E5SzZiSk1zNHhWQ1V4ZFN5a2kyUTFHOThuUENndUp0dTY0TmlURjN6ejY2ZWU4M1NIMzBYWWtjYm03VXhaRk40Z1Y1eWpZMGs4Q1BSRUJGOEFnOTR0bWphZmVfeW0zeXEwcjRMTkRJd1RaR2lmSUZuZUtwT296YkJIclBuVDZMSWNoMVVZVlVla0g4YjYyZldPSFdFcUVPb1hvS3NaelgxaWhEQUlkdjd4bVdESVctLVp3T0IwcjQ4cEk1THJ2ZWFsTGJNUTJuNllseVpYQW0xeUUzWjdJTHNrVlMtenFzR2QzeTdyS2h2Yk9KYmc?oc=5",
+  "missiles": 3,
+  "drones": 0,
+  "id": "2026-11-29-int-tenfzr2qzetdys2h2yk9kymc"
+ },
+ {
   "ts": "2026-11-29T07:48:00+03:00",
   "region": "east",
   "type": "official",
