@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-11-27T20:35+03:00",
+  "houthiAsOf": "2026-11-29T18:34+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -42,11 +42,12 @@
    "2026-11-24": 97,
    "2026-11-25": 109,
    "2026-11-26": 117,
-   "2026-11-27": 121
+   "2026-11-27": 121,
+   "2026-11-29": 123
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOazgtOGtVeXVLU2k5NGlyTkJXYUxEX0NISXhVTmF1eG4wZmNUYU9scjBvaWVUTmVIaEthWHgyNzhpNWFCanZsNUs3X0JtSEwxLXc5UXNOaVlydU9uUnVWc0o3cHhrUEN1NjNaMEVTSm5tN2tIXzZGdnlqcWI4YldpZGc2ZEJaVlRoZEhJa2dnU1JZb1llTXltdlRTX2pwTXhLUEpOOGg4YnViYVF1NzMteExwREV5U0d2ZGFqcUlnclplNFZ6UDI2Skl0U2puUjJNMTFvQ2l6MEFqYVotZWNCUGhJS2RYWkJraExUc0owNjZrMW9ENWt4Um55TDBUWXc3eHd4akpEQnVHRHVLaE9mS293TzBHMzE3ZHVXaUVLTlYzTko4SWNTZ3BONTNSYkRsdV9mMENLU1RndWw4UlRVUHZmRll5YWlVekF0ZmxPT3AtV0tiaGQzTUtUeFVoYUhlOVVCYVd2aHRwVkhYWVFhSjVRY180WmZJdzJJZEdEUE9SVnNscl9KZFV2SnZ1SjYwNVg0dWM4ejJoT29TX1N2WEZsMy12ZlBHeGJBX2VneHY2QWtZdmNIUm55RFJ1VUxqcDhZMnZwU21kZTTSAcsDQVVfeXFMTms4LThrVXl1S1NpOTRpck5CV2FMRF9DSEl4VU5hdXhuMGZjVGFPbHIwb2llVE5lSGhLYVh4Mjc4aTVhQmp2bDVLN19CbUhMMS13OVFzTmlZcnVPblJ1VnNKN3B4a1BDdTYzWjBFU0pubTdrSF82RnZ5anFiOGJXaWRnNmRCWlZUaGRISWtnZ1NSWW9ZZU15bXZUU19qcE14S1BKTjhoOGJ1YmFRdTczLXhMcERFeVNHdmRhanFJZ3JaZTRWelAyNkpJdFNqblIyTTExb0NpejBBamFaLWVjQlBoSUtkWFpCa2hMVHNKMDY2azFvRDVreFJueUwwVFl3N3h3eGpKREJ1R0R1S2hPZktvd08wRzMxN2R1V2lFS05WM05KOEljU2dwTjUzUmJEbHVfZjBDS1NUZ3VsOFJUVVB2ZkZZeWFpVXpBdGZsT09wLVdLYmhkM01LVHhVaGFIZTlVQmFXdmh0cFZIWFlRYUo1UWNfNFpmSXcySWRHRFBPUlZzbHJfSmRVdkp2dUo2MDVYNHVjOHoyaE9vU19TdlhGbDMtdmZQR3hiQV9lZ3h2NkFrWXZjSFJueURSdVVManA4WTJ2cFNtZGU0?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nUy1uU3JkN0hDbnltaTJrbmwxUmpQb0VudjU5NVphQnBwdDRjalJWclN4S2QtWGU5ZFBoLVFuNG5KeHZScjI0?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -103,8 +104,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQcnU2SXNCMUFyaHZ0ZTFJTjZRWWcydDZTNVVGZWF6Y1Bncmt3T25ZSWVFMW5PNm1saDV4ellITm94azhSZl8zY3d1aHdMS1Y4ZzR2SW5rZFBheFZlbjdDVk85YzY0M0JpUURBY2lOUzNDV3daRXN3MmtLMmMtdm1TWV9JWHNxYmgzS2REMi1XNk5Ba0tjN0hFSzBZR0YwdlotMHZnTkRpclhuV2pkRUJTQV8xUkFfR1FSeVQzWk5ibEkxSmw3b1ZRV3pTdVFDcUQ3Q0swWTl1eDNhYlduMTZsbGhiaXBJT2wyRkdEZnpiQ3J1ZzlOT2pSYmQ5N0Vzd05aZTdkRGZfcGlESjJBOEdlWHBfR0RCQktsTmpnZjNiRXdtWTNQX2tXSDNET29xYS1IZ0NMRjY3SE81T3FVVkRlR0FBZkxweGlCYmd1QlVlcTU5ZUE5MXVIR3lkSFB2Zm95cXBYUS15UFZVUFYyNmZ3XzJUZ2tJZmNzUWdtWmJHMnBuTUdRcHFpQktIYjRJcDJ2WHRiNnlmU3hRSmhjclB2THhhWjFkZFR1N3MxN0p0bTVVUXhMOGR3SjI3dTA0ejB5WFhULUVULXcwSUZnaVVtWWlhMU5CSE5xNU9jTlMtVkdrbWprMDBkVEJwZm5ZRmh4U2h5dWptZWZmd2h4QlhVX3NIZXpQbkV3UWZxYjRMN1NhNnJNSklkOXlKcWlDWHRhUXc?oc=5"
  },
  "status": {
-  "lastRun": "2026-11-29T18:40:22+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-11-29T18:45:27+03:00",
+  "note": "إضافة الحصيلة اليومية الجديدة لعمليات الجيش اليمني في اليمن.",
+  "added": 1
  }
 }
