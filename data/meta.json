@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-11-29T18:34+03:00",
+  "houthiAsOf": "2026-11-30T18:44+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -43,11 +43,12 @@
    "2026-11-25": 109,
    "2026-11-26": 117,
    "2026-11-27": 121,
-   "2026-11-29": 123
+   "2026-11-29": 123,
+   "2026-11-30": 93
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nUy1uU3JkN0hDbnltaTJrbmwxUmpQb0VudjU5NVphQnBwdDRjalJWclN4S2QtWGU5ZFBoLVFuNG5KeHZScjI0?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxObDZYYTdBTlYyOERMcWV5NlQ0MGhTQmNfbllVbVdmS3JEZDVHUF94cVJmZmNEcDBZbUdYbXp1a2pwU19MVTV0ai1yNXVKRDVud3U0TUJzVUg3cnNKVUNrX3JTOE96RDlSVDEwVmxRY2dHWWZFNUVzLW51MVA4SnF4RFY3M0lQc1JOTnhtZXduYWxqb1VwVER1Tkh0ZzJ5TXVZUWFyZW5CRVQ2NkpTQjRpbGdQOU11dU04azVjZExtcTN3aEpyTkhBSEthWnR2ZGs3OF9mX29JTWVudUFyRHV1OGxtUmZTQUNCT2FfVmxGV1NjRk1ESEo5Nm1RR0NEWGNLSkJRYlluazZZYnVBcUdZQ0xJLVFiSk1uMEQzcnZHSHZ6M19LbEozbHRzT2dqTEhndjNEZG1wU24zdWloOTZRaE1VS09VVXhOUjBjNzNFSmd0XzBuck42MWRfdnNHU19kUjg0aXVBLWROVEZmTms0cm5qS1V4V08wZHM4VnJSNUt0NVpmNldJX1Znc3NkOGwwU1NJWWRkeHZMaDljWnY1RVJBRVVPS0dCLTNHQUJjM2Zqb2pUZVZNRzIweE1FNEV0dHVyV2VLN0k0cThCT1F2MFdkY1JsOTNUalE?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -76,7 +77,7 @@
   "ksaInjuries": 364,
   "ksaNote": "19 وفاة و364 إصابة بالمطارات حسب مؤتمر التحالف (15 أكتوبر)، مضافًا لها الحالات الرسمية المعلنة بعده: 6 إصابات في نجران (18 أكتوبر)، ووفاتان وإصابتان في حقل شيبة (21 أكتوبر)، ووفاة و8 إصابات في مطار الملك فهد بالدمام (21 أكتوبر). إصابات الهجمات خارج المطارات قبل 15 أكتوبر غير مشمولة",
   "ksaUrl": "https://sabq.org/article/ab8lehj",
-  "vehicleAsOf": "2026-11-28T20:43+03:00",
+  "vehicleAsOf": "2026-11-30T18:44+03:00",
   "vehicleDays": {
    "2026-10-11": 180,
    "2026-10-12": 380,
@@ -98,13 +99,14 @@
    "2026-11-22": 64,
    "2026-11-25": 76,
    "2026-11-27": 81,
-   "2026-11-28": 63
+   "2026-11-28": 63,
+   "2026-11-30": 81
   },
   "vehicleNote": "آليات وعربات وأسلحة حوثية دُمّرت أو أُعطبت، حسب الحصائل اليومية لمتحدث القوات المسلحة اليمنية من 11 إلى 24 أكتوبر (رقم من طرف واحد). حصيلة 18 أكتوبر قالت \"عشرات\" بدون رقم، و21-22 أكتوبر والأيام الأولى بدون أرقام، فالمجموع الفعلي أعلى.",
-  "vehicleUrl": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQcnU2SXNCMUFyaHZ0ZTFJTjZRWWcydDZTNVVGZWF6Y1Bncmt3T25ZSWVFMW5PNm1saDV4ellITm94azhSZl8zY3d1aHdMS1Y4ZzR2SW5rZFBheFZlbjdDVk85YzY0M0JpUURBY2lOUzNDV3daRXN3MmtLMmMtdm1TWV9JWHNxYmgzS2REMi1XNk5Ba0tjN0hFSzBZR0YwdlotMHZnTkRpclhuV2pkRUJTQV8xUkFfR1FSeVQzWk5ibEkxSmw3b1ZRV3pTdVFDcUQ3Q0swWTl1eDNhYlduMTZsbGhiaXBJT2wyRkdEZnpiQ3J1ZzlOT2pSYmQ5N0Vzd05aZTdkRGZfcGlESjJBOEdlWHBfR0RCQktsTmpnZjNiRXdtWTNQX2tXSDNET29xYS1IZ0NMRjY3SE81T3FVVkRlR0FBZkxweGlCYmd1QlVlcTU5ZUE5MXVIR3lkSFB2Zm95cXBYUS15UFZVUFYyNmZ3XzJUZ2tJZmNzUWdtWmJHMnBuTUdRcHFpQktIYjRJcDJ2WHRiNnlmU3hRSmhjclB2THhhWjFkZFR1N3MxN0p0bTVVUXhMOGR3SjI3dTA0ejB5WFhULUVULXcwSUZnaVVtWWlhMU5CSE5xNU9jTlMtVkdrbWprMDBkVEJwZm5ZRmh4U2h5dWptZWZmd2h4QlhVX3NIZXpQbkV3UWZxYjRMN1NhNnJNSklkOXlKcWlDWHRhUXc?oc=5"
+  "vehicleUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxObDZYYTdBTlYyOERMcWV5NlQ0MGhTQmNfbllVbVdmS3JEZDVHUF94cVJmZmNEcDBZbUdYbXp1a2pwU19MVTV0ai1yNXVKRDVud3U0TUJzVUg3cnNKVUNrX3JTOE96RDlSVDEwVmxRY2dHWWZFNUVzLW51MVA4SnF4RFY3M0lQc1JOTnhtZXduYWxqb1VwVER1Tkh0ZzJ5TXVZUWFyZW5CRVQ2NkpTQjRpbGdQOU11dU04azVjZExtcTN3aEpyTkhBSEthWnR2ZGs3OF9mX29JTWVudUFyRHV1OGxtUmZTQUNCT2FfVmxGV1NjRk1ESEo5Nm1RR0NEWGNLSkJRYlluazZZYnVBcUdZQ0xJLVFiSk1uMEQzcnZHSHZ6M19LbEozbHRzT2dqTEhndjNEZG1wU24zdWloOTZRaE1VS09VVXhOUjBjNzNFSmd0XzBuck42MWRfdnNHU19kUjg0aXVBLWROVEZmTms0cm5qS1V4V08wZHM4VnJSNUt0NVpmNldJX1Znc3NkOGwwU1NJWWRkeHZMaDljWnY1RVJBRVVPS0dCLTNHQUJjM2Zqb2pUZVZNRzIweE1FNEV0dHVyV2VLN0k0cThCT1F2MFdkY1JsOTNUalE?oc=5"
  },
  "status": {
-  "lastRun": "2026-11-30T18:44:02+03:00",
+  "lastRun": "2026-11-30T18:49:06+03:00",
   "note": "ما فيه تطورات مهمة جديدة.",
   "added": 0
  }
