@@ -1,5 +1,38 @@
 [
  {
+  "ts": "2026-12-01T19:09:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "other",
+  "source": "Anadolu Ajansı",
+  "title": "التحالف: تدمير 11 مسيرة حوثية وصاروخي كروز شرقي السعودية",
+  "summary": "نقلاً عن Anadolu Ajansı.",
+  "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNWU1hZVNueFZveVJPdGR6NkZybHBURDNSOFNYOENsMHktN1NxaWlsRGhvOFhqVk5wemRpU29EaU9vR3pLaTdfQ0VwTTJSQmJiRGVRUFEzYkhaeFI4YXRmcVBtZEc4SXdaMEZaUXRLRGxvWC12eGQwWUIwSnM5WHRKbUxWajRHdy1mVi1Wc3N4TGZvOGxMWi1mM0tzN0ZRZmdMSTROaTR0MjhXc0h4Y3JhWEVWY3ZSajhIZjktX1paZ01kMWJrLWRXc05yYUZ3am9SWDl2X3hTYjFKV2hUMXYyZ0NuZXA1LVZMZGlXVXFJeW5sVEhjNXU1aVM1cVYxYjBVOU9TS2VLMjlzRzhJS1lSTXdoVFZlSXVMZkE3ejNJdG5QaDdPeHZmS29SVEVEMVlvZm9GZUdWSEJzdmZBZlp3ZzFzLXJMeXhQSlpfNVZaLTJsNjFORU91WjRmNnVZWVZ4N0xSdVgtaWJYdkZGT1BKVjd4Z3hiNkprQ3NoeGRMRmI0ZjVXT2h6QXZoQnItX2swY1VhYXZzQU9WUmM3Q0VqZ3NqQWJTeEtfTHdaZ1pkT2xpanp4MlNUX1pZdmRkMVg2Y3JCYjBJNTcxeklpaXJ6ZWZoU1gxNFpMbnhPbmdMV1hNTk9CWmZJbkU2alNTTGdySnFjZlNPNkFrSnZpWkFfeQ?oc=5",
+  "id": "2026-12-01-ksa-dysnfjzlnpnkfrsnzpwkffeq"
+ },
+ {
+  "ts": "2026-12-01T16:41:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "other",
+  "source": "جريدة الرياض",
+  "title": "التحالف: اعتراض وتدمير 5 طائرات مسيّرة في المنطقة الشرقية",
+  "summary": "نقلاً عن جريدة الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85eVpXVEtuanZvc0dMM3pkNXlhQVI2ZWJ5S3U4X0M2MWhzVHdLODF1M2tYcWZuS3BVby1HbXlrNF84bTdmcUNv?oc=5",
+  "id": "2026-12-01-east-s3bvby1hbxlrnf84btdmcunv"
+ },
+ {
+  "ts": "2026-12-01T16:38:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "other",
+  "source": "alyaum",
+  "title": "التحالف.. اعتراض وتدمير 5 مسيرات بالشرقية خلال الساعات الماضية",
+  "summary": "نقلاً عن alyaum.",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nNG16ZHhwc3JkZi04UE5mSF9kbWNQenk1Q2NXendJblZqVjR1SEFtYWdQbmFlWU1aNUEzLW16dHlBaThZenBWc3RaYm9QNVVIZjhJ0gFTQVVfeXFMT2c0bXpkeHBzcmRmLThQTmZIX2RtY1B6eTVDY1d6d0luVmpWNHVIQW1hZ1BuYWVZTVo1QTMtbXp0eUFpOFl6cFZzdFpib1A1VUhmOEk?oc=5",
+  "id": "2026-12-01-east-pofl6cfzzdfpib1a1vuhmoek"
+ },
+ {
   "ts": "2026-12-01T06:17:00+03:00",
   "region": "east",
   "type": "official",
@@ -1824,39 +1857,6 @@
   "summary": "أعلن التحالف اعتراض وتدمير أربعة تهديدات جوية أُطلقت باتجاه المنطقة الشرقية والرياض والمنطقة الجنوبية.",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rc1hNQUNvTlBYUWNvSDBocF9XWVpmRC1Hd1RNLU16MjduNGRody1JT3c3SUVuTUg3VkM4c0VCU3dTYzJYSDJuN2hzazJmWEJGX1HSAVRBVV95cUxPQk0wdFRydVVsU0JmdTVQUTZTT3d4M2gtTGRMQzgtV0FHVHFYM3BDa0N5YktNMnFySUVCNWpNQnk2V0xSSjhKMzFuZWRzZEgxV2lJcG4?oc=5",
   "id": "2026-11-11-east-ssjhkmzfuzwrzzegxv2ljcg4"
- },
- {
-  "ts": "2026-11-10T16:23:00+03:00",
-  "region": "ksa",
-  "type": "official",
-  "kind": "other",
-  "source": "الشرق الأوسط",
-  "title": "التحالف» يعترض صواريخ ومسيّرة باتجاه السعودية... وهجوم واسع على مواقع الحوثيين في لحج (تغطية حية)",
-  "summary": "نقلاً عن الشرق الأوسط.",
-  "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxOVXFwVFpCZTRsZ2hJamlGckptZDlJbVJ2X2dzTWl3NW9uc1piTVZXeVF5OXVQSDhwQjlMaC1DTXpuS05oYjVVY0dtUlpkVkI0Z0YyalVtcFFhSVFiNjRfZkFhMm5zVldNNDBMUTZWODA1WkdnLUotckw4VGdVREtVLTRFQlVjbXVBcGVmUGlKMUQzVk1QWThNM0xaMXcxSk5lNGhQYkZvNW9PME1TbjNqYWdXNEtxZXlsbko3UDRaMVBaZ3VGSm9pRXB2M1FYbGtxQXVkLTh0WlJXeklfRy1KM1hrbWtGajBTMlVaMkxyZjdTVGNoSTBIVUZXX2pCeDl3dHVBTUxnZHBhdXczWXFoMnRiSWVwNjdaaEh2T0wzYVhLT1d1N3ZZT0Z1eHNfZXlxb242bXhPWGNCNk5Bd0Z5NVhYLVFORF9IQ1R3V0dXZWRaZjNkVGhod0JjTVBQVVpjT0RzRHkwNnhadkVGT2NnWm52c2FSR2NLYXloSlBvY0ZfRHdGdUFuY1dPYW5hWEZPTDEtMUdvNEMwZ2U5djZacVZNV1hsN2VuaUFabTA3ZFJYMWxFX20xUk9YdmxVdTBvc1J6NWF5bmUwSzVCakg1WG5SbHZBSWtPVU4tUnNEY3B3VXRMQTFFWW8tTExVN05sWGhkcUhLQl9QclN6eWtELUhVRm9BOUVTMlAwbkdlVndTd3FiMzFXZmZMWTRVVUVaeXRac1Z4UFJBN0xoTHdfVjNSV3NXcUtUMWdZbzh6RFpLLV9QOXd4elhjd3ljZmNRYzdqeWtPTHFLOHlnYUxJTF8tWXVCZjJlU21GbUsyeTVIY1BfM01qZkdLSFJ0QlR1SU9uVVI5Tk9Ud1pZQ3RRUjFZenFfQXcxYzhlVkNNNUZBTHZ6UDdjTmN0NW54T1NEOVNIMGVQcW5kQVpVWXdwUFNn?oc=5",
-  "id": "2026-11-10-ksa-ovnimgvqcw5kqvpvwxdwufnn"
- },
- {
-  "ts": "2026-11-10T14:15:00+03:00",
-  "region": "ksa",
-  "type": "official",
-  "kind": "other",
-  "source": "France 24",
-  "title": "دوي انفجارات جديدة في الرياض والتحالف يعلن اعتراض صاروخ حوثي",
-  "summary": "نقلاً عن France 24.",
-  "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxOOGkwSWpCN3RPS2FIUFgtbG5HSG5aWm5zOW1WbnBsSmw5bnNWNTQ3cFFxcjdZUFdQNkxYR3pSTnBEc2VYcjQ0NjgtaF9jSjhIMFE0ZXloTjlacHBQSHY2UHg3SUhXT0xZT3pNa2JBY3B6ZXdRUVJ4ODFUTkMyLWdnMU9sWDRaTktQS1RkQ2hrU3QyREJoV0JzckVlalZOdXNhWE1WQ21WNExUeDdfVDl5dGV6ODNYdEV6TWZ0V21uTmU5TGZOQ0ZldFBGRUhHY1RwU3hkVkNiSlFQRFZSRU1MTEl6TTNnOHN4Ukt4NG9qajhMTHBGdU96TS01ZG00MW9TSl9sMTM3Y2duWHVtNWdRRGtCaGhKUnRuNE9Sb0l1WVNidjZaZDVxazFDMWFFZFpyS21hSzB6NmN3RUN4S0FCaGNUTXNWNkNpWk55aVA1WnRDTmp5R2hiM19UbHUxaUU1QlZNSkVGNmJmRUo1LWZrX2hzSllwWUN3aFNsUE1Qc2djNVlvZEQxVC00aDVFbFNyU09PdXN0eWFoSTlEUXZjT2N3MlBrSk0xbzJ2cVVVeXlqUy1DT3ZBNVRXSllybmpvU1NjUm9ld0pPX0doUXo0Q1k3dVQ4NHJIZ1QwOXhZeFBXbGtOZ1FyTnpJXzJBNlEzMG9vc2RPcHNDWWxReVJsSUd4d2czdlRyY21wMzhJck8yZFFZWkRiVXl6bFdiWURrWG9BSGFZa0dudDY1aWpxRm1rRF9wMnhGZjM5alZId2VmS3JYdS14MU1nRm9ZbUlTdGFxdDZLOTJLVDRDRmkyei0yeTVWcjNRaGFR?oc=5",
-  "id": "2026-11-10-ksa-vdrdrmkyei0yetvwcjnragfr"
- },
- {
-  "ts": "2026-11-10T13:37:00+03:00",
-  "region": "yemen",
-  "type": "report",
-  "kind": "other",
-  "source": "الجيش اليمني عبر قناة العربية",
-  "title": "اليمن: الجيش يعلن تنفيذ 744 عملية استهداف ضد الحوثيين، ظهر الثلاثاء",
-  "summary": "أفاد الجيش اليمني بتوسيع نطاق هجماته وتنفيذ 744 عملية استهداف ودحر لميليشيا الحوثي، حسب الجيش اليمني.",
-  "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNMGFaVUZ3MzgtTDdTZWltR3lkSDFIdVV5UldITGpXNFdWUVV1eTJqWUJEWGRDZkZwZVBSY2NIMkY0QmQxSFNZQW9iNFJibGcybEROcEZqRjRuVkNPcXNzUUdZN3pING1VMzZNc0IwMDhoZ0NjRTVnN092QjdKUHBURTBlcTVFY3FxanQ4Z0ttN2lJVjNrMVdnM3BFRGFuaW9pX2RVVy12b1hTTlJXRVMzRkpBY0pBaVFBNzZLaUwxekFJMUNBcVd2MVVENTJuMHJfeG9BRDV3b1VjS1hSTUFYdnF0Qi1FRXZXQXZRY3RUTm9ia3lPeW1oQ3lRM20tMWNQemVwQ3F1Y1dXTGRvMUdFcmlveWJ3MjA3XzdjaGQtMlVndlVKSm9PeHVCbGdnWWllTWZmaDNVUkVQZnBCNHRILWEtdGxfc0t5MDFfbmNXN21YWHJSOHFLM3hEUXc1cmtDeGRkV2UwcURTYm5rdHVjbmpUeVBDSEozZWdTLXZZRGJqV2I2aFQxOGFucXZBeVNPVWk2dGFuUVZTQ3JPeEhkMFRGRWZUc3p4el8tX1QxMFdOT19BSFdIR2ZWSW1RVXk0WUxKQWl2Y2xuTHdqR1A3eHotakp0OTBleXRQLXNURHBwU2wwZ0hkSjE2aXoya21XbDlzbmZrMjZsOXZWMTRuMk5FUlpuRm1nZUdRdjQyRGhyWURxWnM0VlROMnU4T1dYUnJ0MWRLTkxwYlUtcWxvcEhUTk1WUl9YT2040gHABEFVX3lxTFBnQmpoaG9BbUxOU3FoX1RWd1NMSlAyWUlIVjlfOWZ4MDZEN1VYb29XUjlueE1mZUpSR3k2NWdKODlya2dyQkVWVXoza1FWZUVUZm10ZXFoVzRFbWpiOGRCQnFSRGVxTUdqejc0WXJ2YUxIRllKZmVQQXlDSnJpM2ZSdWdIWTdtOUp3R1VBbm4ta3AtMWxrWWZXNWdWUjFCdkw3ZmJUYVV1ekljaEZHMnhfSVdrQlVXVkNLTV8wM290d0JZSjFQZTBWajM4aGZyUFhIU19YQlNoUnViMHVqdW9kcjcybGpoM0NYSVFSSmhyMUZYOFNWZV9tRlBCYjR3dmhJSE5nZFphLXVJYzRtNE14a1Z2NGNqb0JuenNNSzhJRjN6ZlJVVzJyM0pieXE3ZkVEMEFpZU96Yy1iOVIwS2UxNU9zUXhXM1hwMkMyTXFHQk9RR2lKYVdUYVdqLU1oSGZqbkF3SkVlNnpzS1lzWG9tdnR4SmlFRlRURkI1dTRQVGpDQ2NZT3NzYzdUbEkzTU1uaWlzOHlvQ3Jza1djNEdkRTByLUZrNTNLMnZ5c0FEaUo5Zm1JM1VLcXFScWdYR09BRTFlb3dmU2hZdUROZGhpQmZMYnlKYkppSWNuV2EzQXVpS1NxbjQtbVhSbzVTdUVwbmlSVF9lSUsyVWoxdFIxZC1lZXRnaWdhVlFvdms4UVVydUJRV1RHMGVQSzNLVkFpUUNHaWNVbG9ja2NvWk9XV0pCRTBlOGRETnEzZnNzUw?oc=5",
-  "id": "2026-11-10-yemen-9xv0pcrtblogretnezznnzuw"
  },
  {
   "ts": "2026-11-10T10:43:00+03:00",
