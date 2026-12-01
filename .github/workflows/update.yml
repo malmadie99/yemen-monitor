@@ -6,12 +6,12 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  models: read
+  contents: write  # كتابة ملفات data
+  actions: write   # عشان التشغيلة تشغّل اللي بعدها (سلسلة بدون فجوات)
 
 concurrency:
   group: update-news
-  cancel-in-progress: true
+  cancel-in-progress: false  # ما نقطع تشغيلة شغالة؛ اللي بعدها ينتظر دوره
 
 jobs:
   update:
@@ -22,11 +22,10 @@ jobs:
       - name: Update data (loop until the next scheduled start)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          END=$(( $(date +%s) + 5*3600 + 40*60 ))
+          END=$(( $(date +%s) + 5*3600 + 20*60 ))
           while true; do
             # always start from the latest remote state: an overlapping run may have pushed since we checked out
             git fetch -q origin main && git reset -q --hard origin/main || true
@@ -39,3 +38,11 @@ jobs:
             [ "$(date +%s)" -ge "$END" ] && break
             sleep 300
           done
+
+      # سلسلة ذاتية: كل تشغيلة تشغّل اللي بعدها قبل ما تخلص، والجدولة كل ساعة احتياط فقط
+      # (GitHub يتأخر أو يتجاوز تشغيلات cron أحياناً، وكانت تطلع فجوات 3 إلى 8 ساعات)
+      - name: Start next run
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main
