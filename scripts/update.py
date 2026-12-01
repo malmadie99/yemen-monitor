@@ -19,6 +19,7 @@ Env:
 import datetime as dt
 import difflib
 import email.utils
+import hashlib
 import html
 import json
 import os
@@ -97,6 +98,14 @@ def http(url, data=None, headers=None, timeout=40):
         return r.read()
 
 
+def h16(s):
+    """Short stable hash: seen.json stores these instead of full titles/Google News URLs (≈15x smaller)."""
+    return hashlib.sha1((s or "").encode("utf-8")).hexdigest()[:16]
+
+
+HEX16 = re.compile(r"[0-9a-f]{16}")
+
+
 def host(u):
     try:
         return urllib.parse.urlparse(u).hostname or ""
@@ -123,6 +132,25 @@ def is_blocked(u, name=""):
 
 WEATHER = re.compile("طقس|أمطار|امطار|الأرصاد|الارصاد|رعدية|رعدي|سيول|ضباب|غبار|عواصف|عاصفة|رياح|هطول|الحرارة")
 ATTACK = re.compile("صاروخ|صواريخ|مسيّر|مسير|اعتراض|الحوثي|حوثي|باليستي|كروز|اعتداء|هجوم|استهداف")
+
+
+# Statements of condemnation / welcome / solidarity are noise for this page (no event happened).
+CONDEMN = re.compile("تدين|تدين|يدين|إدانة|ادانة|استنكار|تستنكر|يستنكر|ترحب|يرحب|ترحّب|يرحّب|تؤكد دعمها|تضامن|يشيد|تشيد")
+STRONG = re.compile("اعتراض|اعترض|تدمير|يدمر|يدمّر|دمر|إنذار|انذار|زوال الخطر|قصف|غارة|غارات|مقتل|تحييد|عملية|عمليات|إصابة|اصابه|سقوط|هدف|أهداف|منصة|إسقاط")
+
+
+def is_noise(title):
+    return bool(CONDEMN.search(title or "")) and not STRONG.search(title or "")
+
+
+# Coalition strikes inside Yemen sometimes get tagged "ksa" by the weak fallback classifier; fix only the unambiguous cases.
+YEMEN_STRIKE = re.compile(r"(?:تدمير|يدمر|يدمّر)\s*\d*\s*(?:هدف|أهداف)|محافظات يمنية|محافظة يمنية")
+
+
+def fix_region(x):
+    if x.get("region") == "ksa" and x.get("kind") != "intercept" and YEMEN_STRIKE.search(x.get("title", "")) \
+            and not re.search("اعتراض|باتجاه", x.get("title", "")):
+        x["region"] = "yemen"
 
 
 def is_weather(title):
@@ -173,10 +201,10 @@ def fetch_candidates(seen):
                 if is_uae(src_url, src_name) or not is_trusted(src_url):
                     continue
             if is_uae(link) or is_blocked(link, src_name) or is_blocked(src_url) or is_weather(title) \
-                    or not KEYWORDS.search(title + " " + desc):
+                    or is_noise(title) or not KEYWORDS.search(title + " " + desc):
                 continue
             k = norm(title)
-            if k in seen or link in seen or k in keys:
+            if h16(k) in seen or h16(link) in seen or k in keys:
                 continue
             keys.add(k)
             out.append({"title": title, "desc": desc, "link": link, "ts": ts.isoformat(timespec="minutes"),
@@ -219,8 +247,9 @@ def call_llm(prompt):
             except Exception as e:
                 errs.append(f"gemini {model}: {e}")
     # GitHub Models was retired (2026-07-30), so there is no free built-in LLM anymore.
-    # Fall back to a conservative rule-based classifier so the page keeps updating.
-    log("no LLM available (" + ("; ".join(errs) or "no GEMINI_API_KEY") + "); using rule-based fallback")
+    log("no LLM available (" + ("; ".join(errs) or "no GEMINI_API_KEY") + ")")
+    if gkey:
+        return None  # transient failure: main() defers fresh items instead of burning them on the weak fallback
     return rule_based(prompt)
 
 
@@ -367,6 +396,9 @@ def cleanup(news):
         blocked = is_blocked(x.get("url", ""), x.get("source", "") if bot else "")
         if bot and (blocked or is_weather(x.get("title", ""))):
             continue  # drop bot items from the blocked outlet and weather items entirely
+        if x.get("kind") != "intercept" and is_noise(x.get("title", "")):
+            continue  # condemnation/welcome statements: not an event
+        fix_region(x)
         if x.get("id") in NOT_COUNTED and x.get("kind") == "intercept":
             x["kind"] = "other"
             x.pop("missiles", None); x.pop("drones", None)
@@ -381,8 +413,11 @@ def cleanup(news):
 
 
 def main():
-    news = cleanup(load(NEWS, []))
+    news = load(NEWS, [])
     meta = load(META, {"status": {}, "casualties": {}})
+    prev_run = (meta.get("status") or {}).get("lastRun")
+    snap0 = json.dumps([news, {k: v for k, v in meta.items() if k != "status"}], sort_keys=True, ensure_ascii=False)
+    news = cleanup(news)
     cas0 = meta.setdefault("casualties", {})  # drop links to the blocked outlet from the headline captions
     for k0, v0 in list(cas0.items()):
         if isinstance(v0, str) and v0.startswith("http") and is_blocked(v0):
@@ -390,7 +425,7 @@ def main():
     for e0 in cas0.get("ksaExtra") or []:
         if is_blocked(e0.get("url", "")):
             e0["url"] = ""
-    seen_list = load(SEEN, [])
+    seen_list = list(dict.fromkeys(x if HEX16.fullmatch(x) else h16(x) for x in load(SEEN, [])))  # migrates old entries
     seen = set(seen_list)
     cands = fetch_candidates(seen)
     log(f"{len(cands)} new candidates")
@@ -404,10 +439,16 @@ def main():
         recent = [{"ts": x["ts"], "title": x.get("title"), "kind": x.get("kind"), "region": x.get("region"),
                    "missiles": x.get("missiles"), "drones": x.get("drones")}
                   for x in news if x.get("ts", "") >= (NOW - dt.timedelta(hours=48)).isoformat()]
-        prompt = json.dumps({"now_riyadh": NOW.isoformat(timespec="minutes"), "existing": recent,
-                             "candidates": [dict(i=i, **{k: c[k] for k in ("ts", "outlet", "title", "desc")})
-                                            for i, c in enumerate(cands)]}, ensure_ascii=False)
-        res = call_llm(prompt)
+        def make_prompt(cs):
+            return json.dumps({"now_riyadh": NOW.isoformat(timespec="minutes"), "existing": recent,
+                               "candidates": [dict(i=i, **{k: c[k] for k in ("ts", "outlet", "title", "desc")})
+                                              for i, c in enumerate(cs)]}, ensure_ascii=False)
+        res = call_llm(make_prompt(cands))
+        if res is None:  # LLM unavailable: keep items younger than 30 min for the next cycle, rule-classify only older ones
+            old_cut = (NOW - dt.timedelta(minutes=30)).isoformat(timespec="minutes")
+            cands = [c for c in cands if c["ts"] <= old_cut]
+            log(f"LLM down: {len(cands)} older candidates classified by rules, the rest deferred")
+            res = rule_based(make_prompt(cands)) if cands else {"items": [], "yemen_daily": [], "note": ""}
         note = (res.get("note") or "").strip()[:300] or None
         for it in res.get("items") or []:
             try:
@@ -463,8 +504,8 @@ def main():
                 cas["vehicleAsOf"], cas["vehicleUrl"] = c["ts"], c["link"]
 
         for c in cands:  # mark everything we showed the model as processed
-            seen_list.append(norm(c["title"]))
-            seen_list.append(c["link"])
+            seen_list.append(h16(norm(c["title"])))
+            seen_list.append(h16(c["link"]))
 
     # prune: keep intercepts forever, other items 21 days
     cutoff = (NOW - dt.timedelta(days=21)).isoformat()
@@ -477,6 +518,15 @@ def main():
         while x.get("id") in ids or not x.get("id"):
             x["id"] = f"{base}-{n}"; n += 1
         ids.add(x["id"])
+
+    snap1 = json.dumps([news, {k: v for k, v in meta.items() if k != "status"}], sort_keys=True, ensure_ascii=False)
+    try:
+        fresh = (NOW - dt.datetime.fromisoformat(prev_run)).total_seconds() < 25 * 60
+    except Exception:
+        fresh = False
+    if not cands and not added and snap0 == snap1 and fresh:
+        print("added=0 east=0 (no change, skipping commit)")  # avoids a git commit every 5 minutes
+        return
 
     if added:
         east = [a for a in added if a["region"] == "east"]
