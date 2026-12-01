@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-01T06:17:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر صحيفة سبق",
+  "title": "المنطقة الشرقية والرياض: اعتراض صاروخين و6 مسيّرات، صباح الثلاثاء",
+  "summary": "أعلن التحالف اعتراض وتدمير صاروخين من طراز كروز أُطلقا باتجاه مدينة الرياض، إلى جانب ست طائرات مسيّرة استهدفت المنطقة الشرقية.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpSnd0cXRaZHpWUU43MHphSnZuTEJFRjB4SjRLS2VDN0RsSEgySWxOSjhpalhSSWhIREIyaDFvWmhDX3NUV0hV?oc=5",
+  "missiles": 2,
+  "drones": 6,
+  "id": "2026-12-01-int-swhireiyadfvwmhdx3nuv0hv"
+ },
+ {
   "ts": "2026-11-30T23:56:00+03:00",
   "region": "ksa",
   "type": "official",
