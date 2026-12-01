@@ -36,7 +36,7 @@
  },
  {
   "ts": "2026-11-30T20:09:00+03:00",
-  "region": "ksa",
+  "region": "yemen",
   "type": "official",
   "kind": "other",
   "source": "الشرق الأوسط",
@@ -946,7 +946,7 @@
  },
  {
   "ts": "2026-11-20T18:30:00+03:00",
-  "region": "ksa",
+  "region": "yemen",
   "type": "official",
   "kind": "other",
   "source": "Qatar news agency",
@@ -1218,7 +1218,7 @@
  },
  {
   "ts": "2026-11-18T04:57:00+03:00",
-  "region": "ksa",
+  "region": "yemen",
   "type": "official",
   "kind": "other",
   "source": "الشرق للأخبار",
@@ -1539,17 +1539,6 @@
   "id": "2026-11-14-yemen-bmdhowrebdhyzkzoy1bvuk5h"
  },
  {
-  "ts": "2026-11-14T10:40:00+03:00",
-  "region": "ksa",
-  "type": "report",
-  "kind": "other",
-  "source": "صحيفة اليوم السعودية",
-  "title": "البرلمان العربي يرحّب بقرار مجلس الأمن لوقف اعتداءات 'الحوثي' وتمديد العقوبات",
-  "summary": "نقلاً عن صحيفة اليوم السعودية.",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxMndwTHRSaFhSQkkzODJhSDV1ckZXNWkyWnViVjAyUkRFRU9ualNmUXBwUnN5cmVWRjlkOHlENnFzZTdYNlZFaF90aUt4LW5BNzJN0gFTQVVfeXFMUDEyd3BMdFJoWFJCSTM4MmFINXVyRlc1aTJadWJWMDJSREVFT25qU2ZRcHBSc3lyZVZGOWQ4eUQ2cXNlN1g2VkVoX3RpS3gtbkE3Mk0?oc=5",
-  "id": "2026-11-14-ksa-ln1g2vkvox3rps3gtbke3mk0"
- },
- {
   "ts": "2026-11-14T01:46:00+03:00",
   "region": "ksa",
   "type": "official",
@@ -1653,17 +1642,6 @@
   "summary": "أعلنت القوات المسلحة اليمنية تنفيذ 703 استهدافات وتحييد 219 من عناصر وقيادات ميليشيا الحوثي، حسب الجيش اليمني.",
   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xQ0JGUmNwLXNuTjZVQmJrWWlNNW92Y21xVVhlcFdqaWJyMFMwNjBXbktKZFpEbVJYdHpvMzdHOEFsVDBBeGJF?oc=5",
   "id": "2026-11-12-yemen-bvjydhpvmzdhoefsvdbbegjf"
- },
- {
-  "ts": "2026-11-12T16:10:00+03:00",
-  "region": "ksa",
-  "type": "report",
-  "kind": "other",
-  "source": "عكاظ",
-  "title": "الأردن تدين استمرار اعتداءات ميليشيا الحوثي الإرهابية على السعودية",
-  "summary": "نقلاً عن عكاظ.",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CcjE2WUxnWjVhdkFqaV9DbFRFOUFJZFBLM3RRamtoMnhwRVVLZmE5TXBWc2x0aGljc3E3dkhfLVRnMlhQalBGSHJLN19neHJVOVHSAVRBVV95cUxNLXB6V3J1Uno1bFg4UEozMTlFRjk2SzA2Y0RjU3QwM3Nwb1lkcVF6X1YwbFRpVV9PaXhJTVc5cWl4eTNoX1c1VmxiaGJ4Vm8yRWZzXzc?oc=5",
-  "id": "2026-11-12-ksa-ox1c1vmxiagj4vm8yrwzzxzc"
  },
  {
   "ts": "2026-11-12T14:29:00+03:00",
