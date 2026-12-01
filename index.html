@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>رصد اليمن والمملكة</title>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#2f6f62">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600&display=swap"></noscript>
 <style>
 :root{
   --bg:#f3f5f4; --surface:#ffffff; --fg:#1d2624; --muted:#5d6b67; --line:#dbe2df;
@@ -63,6 +68,8 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
 .cas .num.sm{font-size:1.2rem;color:var(--muted)}
 .cas .sep{flex-basis:100%;height:1px;background:var(--line)}
 .cas .cap a{color:var(--accent)}
+.more{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:10px;padding:10px;width:100%;cursor:pointer;margin-top:10px}
+.more:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .count{font-size:.85rem;color:var(--accent);font-weight:500}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -74,7 +81,7 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     <p class="sub">أخبار الحرب في اليمن والهجمات على السعودية، من مصادر رسمية ووكالات معروفة بدقتها.</p>
   </header>
 
-  <div class="status" id="status"><span><span class="dot"></span>آخر تحديث: <b id="lastRun">…</b></span><span>يتحدث تلقائيًا كل ٣٠ دقيقة</span><span class="note" id="note"></span></div>
+  <div class="status" id="status"><span><span class="dot"></span>آخر تحديث: <b id="lastRun">…</b></span><span id="cadence">يفحص المصادر كل ٥ دقائق</span><span class="note" id="note"></span></div>
 
   <div class="tally" id="tally" hidden>
     <div><span class="num" id="t-m">0</span><span class="lbl">صاروخ اعتُرض</span></div>
@@ -116,18 +123,18 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     <h2>للمتابعة اللحظية على X</h2>
     <p class="calm">افتح الحساب في تطبيق X واضغط الجرس عشان يوصلك إشعار فور النشر.</p>
     <ul>
-      <li><a href="https://x.com/CJFCSpox" target="_blank" rel="noopener">المتحدث باسم التحالف @CJFCSpox</a></li>
-      <li><a href="https://x.com/modgovksa" target="_blank" rel="noopener">وزارة الدفاع @modgovksa</a></li>
-      <li><a href="https://x.com/SaudiDCD" target="_blank" rel="noopener">الدفاع المدني @SaudiDCD</a></li>
-      <li><a href="https://x.com/spagov" target="_blank" rel="noopener">واس @spagov</a></li>
-      <li><a href="https://x.com/AlArabiya_Brk" target="_blank" rel="noopener">العربية عاجل @AlArabiya_Brk</a></li>
+      <li><a href="https://x.com/CJFCSpox" target="_blank" rel="noopener noreferrer">المتحدث باسم التحالف @CJFCSpox</a></li>
+      <li><a href="https://x.com/modgovksa" target="_blank" rel="noopener noreferrer">وزارة الدفاع @modgovksa</a></li>
+      <li><a href="https://x.com/SaudiDCD" target="_blank" rel="noopener noreferrer">الدفاع المدني @SaudiDCD</a></li>
+      <li><a href="https://x.com/spagov" target="_blank" rel="noopener noreferrer">واس @spagov</a></li>
+      <li><a href="https://x.com/AlArabiya_Brk" target="_blank" rel="noopener noreferrer">العربية عاجل @AlArabiya_Brk</a></li>
     </ul>
   </section>
 </div>
 
 <script>
 (function(){
-  var items=[], meta=null, filter="int";
+  var items=[], meta=null, filter="int", limit=40, etag={};
   try{var s=localStorage.getItem("f"); if(s) filter=s;}catch(e){}
   var feed=document.getElementById("feed");
   var tagMap={official:["رسمي","t-official"],report:["تقرير","t-report"],claim:["ادعاء","t-claim"]};
@@ -136,7 +143,7 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
   var fmtFull=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"});
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   function setPressed(){document.querySelectorAll(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===filter?"true":"false");});}
-  document.querySelectorAll(".chip").forEach(function(b){b.addEventListener("click",function(){filter=b.dataset.f;try{localStorage.setItem("f",filter)}catch(e){}setPressed();render();});});
+  document.querySelectorAll(".chip").forEach(function(b){b.addEventListener("click",function(){filter=b.dataset.f;limit=40;try{localStorage.setItem("f",filter)}catch(e){}setPressed();render();});});
   setPressed();
 
   function render(){
@@ -144,7 +151,8 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     items.forEach(function(x){if(x.kind==="intercept"&&new Date(x.ts).getTime()>=cut){tm+=+x.missiles||0;td+=+x.drones||0;}});
     document.getElementById("t-m").textContent=tm;document.getElementById("t-d").textContent=td;
     document.getElementById("tally").hidden=!items.length;
-    var list=items.filter(function(x){return filter==="all"||(filter==="int"&&x.kind==="intercept")||x.region===filter||(filter==="ksa"&&x.region==="east");}).slice(0,200);
+    var list=items.filter(function(x){return filter==="all"||(filter==="int"&&x.kind==="intercept")||x.region===filter||(filter==="ksa"&&x.region==="east");});
+    var total=list.length; list=list.slice(0,limit);
     feed.textContent="";
     if(!list.length){feed.appendChild(el("div","empty",items.length?"ما فيه أخبار بهالتصنيف حاليًا.":"جاري تحميل الأخبار…"));return;}
     var lastDay="",ul=null;
@@ -160,18 +168,21 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
       li.appendChild(el("h3",null,x.title||""));
       if(x.kind==="intercept"&&(x.missiles||x.drones)){var c=[];if(x.missiles)c.push(x.missiles+" صاروخ");if(x.drones)c.push(x.drones+" مسيّرة");li.appendChild(el("div","count","تم اعتراض: "+c.join(" و ")));}
       if(x.summary) li.appendChild(el("p",null,x.summary));
-      if(x.url&&/^https:\/\//.test(x.url)){var a=el("a",null,"المصدر ←");a.href=x.url;a.target="_blank";a.rel="noopener";li.appendChild(a);}
+      if(x.url&&/^https:\/\//.test(x.url)){var a=el("a",null,"المصدر ←");a.href=x.url;a.target="_blank";a.rel="noopener noreferrer";li.appendChild(a);}
       ul.appendChild(li);
     });
+    if(total>list.length){var mb=el("button","more","عرض المزيد ("+(total-list.length)+")");mb.type="button";mb.addEventListener("click",function(){limit+=60;render();});feed.appendChild(mb);}
   }
 
-  function cap(id,txt,url,asOf){var c=document.getElementById(id);c.textContent="";var d=asOf?new Date(asOf):null;c.appendChild(document.createTextNode((txt||"")+(d&&!isNaN(d)?" — حتى "+fmtDay.format(d):"")+" "));if(url&&/^https:\/\//.test(url)){var a=el("a",null,"المصدر");a.href=url;a.target="_blank";a.rel="noopener";c.appendChild(a);}}
+  function cap(id,txt,url,asOf){var c=document.getElementById(id);c.textContent="";var d=asOf?new Date(asOf):null;c.appendChild(document.createTextNode((txt||"")+(d&&!isNaN(d)?" — حتى "+fmtDay.format(d):"")+" "));if(url&&/^https:\/\//.test(url)){var a=el("a",null,"المصدر");a.href=url;a.target="_blank";a.rel="noopener noreferrer";c.appendChild(a);}}
 
   function renderMeta(){
     if(!meta) return;
     var st=meta.status||{}, lr=document.getElementById("lastRun");
-    if(st.lastRun){var d=new Date(st.lastRun);lr.textContent=isNaN(d)?st.lastRun:fmtFull.format(d);
-      document.getElementById("status").classList.toggle("stale",Date.now()-d.getTime()>2*3600*1000);}
+    if(st.lastRun){var d=new Date(st.lastRun);var mins=Math.round((Date.now()-d.getTime())/60000);lr.textContent=isNaN(d)?st.lastRun:fmtFull.format(d)+(mins>=0&&mins<180?(mins<2?" (الحين)":" (قبل "+mins+" دقيقة)"):"");
+      var late=Date.now()-d.getTime()>75*60*1000;
+      document.getElementById("status").classList.toggle("stale",late);
+      document.getElementById("cadence").textContent=late?"التحديث متأخر عن المعتاد":"يفحص المصادر كل ٥ دقائق";}
     document.getElementById("note").textContent=st.note||"";
     var v=meta.casualties; if(!v) return;
     var ex=Array.isArray(v.ksaExtra)?v.ksaExtra:[], exD=0, exI=0;
@@ -196,10 +207,23 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     document.getElementById("cas").hidden=false;
   }
 
+  // raw.githubusercontent يتحدث خلال دقايق، بينما نشر GitHub Pages يتأخر (وأحياناً يتراكم) مع كثرة التحديثات
+  var RAW="https://raw.githubusercontent.com/malmadie99/yemen-monitor/main/";
+  function getJSON(path){
+    return fetchJSON(RAW+path).catch(function(){return fetchJSON(path);});
+  }
+  function fetchJSON(path){
+    var h={};if(etag[path])h["If-None-Match"]=etag[path];
+    return fetch(path,{cache:"no-cache",headers:h}).then(function(r){
+      if(r.status===304)return null;
+      if(!r.ok)throw new Error(r.status);
+      var e=r.headers.get("ETag");if(e)etag[path]=e;
+      return r.json();
+    });
+  }
   function load(){
-    var t="?t="+Date.now();
-    fetch("data/news.json"+t,{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){items=Array.isArray(j)?j:[];items.sort(function(a,b){return (b.ts||"").localeCompare(a.ts||"");});render();}).catch(function(){if(!items.length){feed.textContent="";feed.appendChild(el("div","empty","تعذّر تحميل الأخبار، بيعيد المحاولة بعد شوي."));}});
-    fetch("data/meta.json"+t,{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){meta=j;renderMeta();}).catch(function(){});
+    getJSON("data/news.json").then(function(j){if(j===null)return;items=Array.isArray(j)?j:[];items.sort(function(a,b){return (b.ts||"").localeCompare(a.ts||"");});render();}).catch(function(){if(!items.length){feed.textContent="";feed.appendChild(el("div","empty","تعذّر تحميل الأخبار، بيعيد المحاولة بعد شوي."));}});
+    getJSON("data/meta.json").then(function(j){if(j!==null)meta=j;renderMeta();}).catch(function(){});
   }
   load();
   setInterval(load,5*60*1000);
