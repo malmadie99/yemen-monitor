@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2026-12-03T19:05:00+03:00",
+  "region": "ksa",
+  "type": "report",
+  "kind": "other",
+  "source": "https://www.sabanew.net/",
+  "title": "القوات المسلحة تنفذ 1021 عملية استهداف ضد مليشيات الحوثي الإرهابية وتحشيداتها وقدراتها العسكرية",
+  "summary": "نقلاً عن https://www.sabanew.net/.",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4bktKLWVFSjZkXzh1S296TXBWWElWenBfa0dwSS1VdXB3Qnd3QTVCQzJ1Z1RXOW82OGtZa0c3NHFJN2wtdVgySTFDRF9tSXRz?oc=5",
+  "id": "2026-12-03-ksa-nhfjn2wtdvgystfdrf9tsxrz"
+ },
+ {
   "ts": "2026-12-03T08:42:00+03:00",
   "region": "ksa",
   "type": "report",
