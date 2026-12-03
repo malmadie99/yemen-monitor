@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-03T18:39+03:00",
+  "houthiAsOf": "2026-12-03T20:31+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -50,7 +50,7 @@
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MTUZIRDVxTWdvUjB0bGR5MnlicXYzTFllT3U1ZVRvUWk1eHcyOElhRng5aURfTGJxcUVZb1JValhvQUZuSV9r?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOUnVjYm1TeE8teUotYS1oM0xhMlVZYnExMzdnanpkSnlzRWRKWllxQ21sTnUySmhBTGZ6dHZvUElUTFNFc1dWRWc4RGhaTHR3VlVqTjI5T3MyV1VRSkJDM05QWU11NExZa1J6TF83LTJCS2o3OXNXQ2paYU5wMU1RdEYxcHZzR3JiTzJ0SXh5R05TbUNxb1J6WnlhLThxZ3JyM2RuR1hTM2padUVrcGVIdnc0SVFXcDJ3MFZMdFRWUklIWmtONmlic3VPNHlsUnFVYmdiM3RJdXkzc2VBYkVTeHBYS1dZM1MwUTF5LTE1dFB3TG1IcEhRUGRtc0lTQ0dLQjRWaDdmTU9NN3ROWWgyNFVMeXgtN09WZVZGdEFmNnZZeDBZempHMGJvcHpLa1hpdW1OcTMxRU5vWG55QlQzeGFtcWpjVTUwV0k4dWFiVVhSSmVIemJOS1dKOE8ta2N5WkZybjMzQjg4UklFYXFCYXgxTERpMk1NVjJXQmtmemQ4WU05ZzNTaTNLRXpuSXJrUlZtN1ZsRU1zRFBSSTNHaW10dGd0aThEYnROTjV6UEVZRm5EMW16dg?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -108,8 +108,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxObDZYYTdBTlYyOERMcWV5NlQ0MGhTQmNfbllVbVdmS3JEZDVHUF94cVJmZmNEcDBZbUdYbXp1a2pwU19MVTV0ai1yNXVKRDVud3U0TUJzVUg3cnNKVUNrX3JTOE96RDlSVDEwVmxRY2dHWWZFNUVzLW51MVA4SnF4RFY3M0lQc1JOTnhtZXduYWxqb1VwVER1Tkh0ZzJ5TXVZUWFyZW5CRVQ2NkpTQjRpbGdQOU11dU04azVjZExtcTN3aEpyTkhBSEthWnR2ZGs3OF9mX29JTWVudUFyRHV1OGxtUmZTQUNCT2FfVmxGV1NjRk1ESEo5Nm1RR0NEWGNLSkJRYlluazZZYnVBcUdZQ0xJLVFiSk1uMEQzcnZHSHZ6M19LbEozbHRzT2dqTEhndjNEZG1wU24zdWloOTZRaE1VS09VVXhOUjBjNzNFSmd0XzBuck42MWRfdnNHU19kUjg0aXVBLWROVEZmTms0cm5qS1V4V08wZHM4VnJSNUt0NVpmNldJX1Znc3NkOGwwU1NJWWRkeHZMaDljWnY1RVJBRVVPS0dCLTNHQUJjM2Zqb2pUZVZNRzIweE1FNEV0dHVyV2VLN0k0cThCT1F2MFdkY1JsOTNUalE?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-03T20:42:07+03:00",
-  "note": "أُضيف 1 خبر.",
-  "added": 1
+  "lastRun": "2026-12-03T21:06:38+03:00",
+  "note": "ما فيه تطورات مهمة جديدة.",
+  "added": 0
  }
 }
