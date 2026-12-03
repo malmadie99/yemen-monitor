@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2026-12-03T20:09:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "other",
+  "source": "صحيفة سبق الإلكترونية",
+  "title": "التحالف: اعتراض وتدمير طائرة مسيّرة أطلقتها مليشيا الحوثي الإرهابية باتجاه المنطقة الجنوبية",
+  "summary": "نقلاً عن صحيفة سبق الإلكترونية.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jWkN2bjFDTGJpN2R1VkNSNnVfM0NXS0hfanBWWlZzRFRPejl3WDFoNGo1eUpDU1U1Y2tYRkZhU3BTX2RjR25v?oc=5",
+  "id": "2026-12-03-ksa-u1u1y2tyrkzhu3btx2rjr25v"
+ },
+ {
   "ts": "2026-12-03T19:05:00+03:00",
   "region": "ksa",
   "type": "report",
