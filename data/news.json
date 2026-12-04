@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-04T04:05:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف العربي عبر وكالة الأنباء اليمنية (سبأ)",
+  "title": "منطقة الرياض: اعتراض وتدمير صاروخ كروز، فجر الجمعة",
+  "summary": "أعلن تحالف دعم الشرعية اعتراض وتدمير صاروخ طواف من نوع كروز أطلقته الميليشيا باتجاه منطقة الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZTXppQml1aThYU1dqUTRqdFFZZ1E1LU50cGxQcldYZVBsTDh4TjFOaE02QUkycUhURm5mYVZ4LWJQSldIMkhrWmZDb0JkczQ5?oc=5",
+  "missiles": 1,
+  "drones": 0,
+  "id": "2026-12-04-int-lwjqsldimkhrwmzdb0jkczq5"
+ },
+ {
   "ts": "2026-12-04T01:54:00+03:00",
   "region": "ksa",
   "type": "official",
