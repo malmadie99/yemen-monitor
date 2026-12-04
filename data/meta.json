@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-03T20:31+03:00",
+  "houthiAsOf": "2026-12-04T17:56+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -46,11 +46,12 @@
    "2026-11-29": 123,
    "2026-11-30": 93,
    "2026-12-02": 109,
-   "2026-12-03": 327
+   "2026-12-03": 327,
+   "2026-12-04": 81
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOUnVjYm1TeE8teUotYS1oM0xhMlVZYnExMzdnanpkSnlzRWRKWllxQ21sTnUySmhBTGZ6dHZvUElUTFNFc1dWRWc4RGhaTHR3VlVqTjI5T3MyV1VRSkJDM05QWU11NExZa1J6TF83LTJCS2o3OXNXQ2paYU5wMU1RdEYxcHZzR3JiTzJ0SXh5R05TbUNxb1J6WnlhLThxZ3JyM2RuR1hTM2padUVrcGVIdnc0SVFXcDJ3MFZMdFRWUklIWmtONmlic3VPNHlsUnFVYmdiM3RJdXkzc2VBYkVTeHBYS1dZM1MwUTF5LTE1dFB3TG1IcEhRUGRtc0lTQ0dLQjRWaDdmTU9NN3ROWWgyNFVMeXgtN09WZVZGdEFmNnZZeDBZempHMGJvcHpLa1hpdW1OcTMxRU5vWG55QlQzeGFtcWpjVTUwV0k4dWFiVVhSSmVIemJOS1dKOE8ta2N5WkZybjMzQjg4UklFYXFCYXgxTERpMk1NVjJXQmtmemQ4WU05ZzNTaTNLRXpuSXJrUlZtN1ZsRU1zRFBSSTNHaW10dGd0aThEYnROTjV6UEVZRm5EMW16dg?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TcUl5UVZvMXQ0ckdRYU1MVXAwWGN5Q1JsR0lhU2JCY19kQ195VmVsMVU1ZmN1MkpxT1FBU1FORngtMFNXV0hKTk0tLTk3c0VudFZyS3p3?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -79,7 +80,7 @@
   "ksaInjuries": 364,
   "ksaNote": "19 وفاة و364 إصابة بالمطارات حسب مؤتمر التحالف (15 أكتوبر)، مضافًا لها الحالات الرسمية المعلنة بعده: 6 إصابات في نجران (18 أكتوبر)، ووفاتان وإصابتان في حقل شيبة (21 أكتوبر)، ووفاة و8 إصابات في مطار الملك فهد بالدمام (21 أكتوبر). إصابات الهجمات خارج المطارات قبل 15 أكتوبر غير مشمولة",
   "ksaUrl": "https://sabq.org/article/ab8lehj",
-  "vehicleAsOf": "2026-11-30T18:44+03:00",
+  "vehicleAsOf": "2026-12-04T17:56+03:00",
   "vehicleDays": {
    "2026-10-11": 180,
    "2026-10-12": 380,
@@ -102,14 +103,15 @@
    "2026-11-25": 76,
    "2026-11-27": 81,
    "2026-11-28": 63,
-   "2026-11-30": 81
+   "2026-11-30": 81,
+   "2026-12-04": 68
   },
   "vehicleNote": "آليات وعربات وأسلحة حوثية دُمّرت أو أُعطبت، حسب الحصائل اليومية لمتحدث القوات المسلحة اليمنية من 11 إلى 24 أكتوبر (رقم من طرف واحد). حصيلة 18 أكتوبر قالت \"عشرات\" بدون رقم، و21-22 أكتوبر والأيام الأولى بدون أرقام، فالمجموع الفعلي أعلى.",
-  "vehicleUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxObDZYYTdBTlYyOERMcWV5NlQ0MGhTQmNfbllVbVdmS3JEZDVHUF94cVJmZmNEcDBZbUdYbXp1a2pwU19MVTV0ai1yNXVKRDVud3U0TUJzVUg3cnNKVUNrX3JTOE96RDlSVDEwVmxRY2dHWWZFNUVzLW51MVA4SnF4RFY3M0lQc1JOTnhtZXduYWxqb1VwVER1Tkh0ZzJ5TXVZUWFyZW5CRVQ2NkpTQjRpbGdQOU11dU04azVjZExtcTN3aEpyTkhBSEthWnR2ZGs3OF9mX29JTWVudUFyRHV1OGxtUmZTQUNCT2FfVmxGV1NjRk1ESEo5Nm1RR0NEWGNLSkJRYlluazZZYnVBcUdZQ0xJLVFiSk1uMEQzcnZHSHZ6M19LbEozbHRzT2dqTEhndjNEZG1wU24zdWloOTZRaE1VS09VVXhOUjBjNzNFSmd0XzBuck42MWRfdnNHU19kUjg0aXVBLWROVEZmTms0cm5qS1V4V08wZHM4VnJSNUt0NVpmNldJX1Znc3NkOGwwU1NJWWRkeHZMaDljWnY1RVJBRVVPS0dCLTNHQUJjM2Zqb2pUZVZNRzIweE1FNEV0dHVyV2VLN0k0cThCT1F2MFdkY1JsOTNUalE?oc=5"
+  "vehicleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TcUl5UVZvMXQ0ckdRYU1MVXAwWGN5Q1JsR0lhU2JCY19kQ195VmVsMVU1ZmN1MkpxT1FBU1FORngtMFNXV0hKTk0tLTk3c0VudFZyS3p3?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-04T17:48:40+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-04T18:08:53+03:00",
+  "note": "تم إدراج حصيلة العمليات العسكرية للجيش اليمني وتفاصيل خسائر الحوثيين ليوم الجمعة.",
+  "added": 1
  }
 }
