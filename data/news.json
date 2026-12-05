@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-05T13:40:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر جريدة المدينة",
+  "title": "المملكة: اعتراض وتدمير طائرة مسيّرة، ظهيرة السبت",
+  "summary": "أعلن تحالف دعم الشرعية اعتراض وتدمير طائرة مسيّرة أطلقتها المليشيا الحوثية باتجاه أراضي المملكة.",
+  "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxQa3NqSGVuQTJXcEd2V3lVSDJOMXFPSVN2WGNFcG5zc2NuNHB0aXRMcXE0WGVkZ21iR2tFZUNBWWF6VE1GZzY1THk2cmpBdW9RQ2o0QzNPejE0WmhodUNTWF95dkpBRGFWZmMzcEJCbFdxM2tYZmlVTWtraDFwR2gtUW9Ebk5wQWFDMTJpVTlGc0RQdlFfdloweG53VkFIRFRNTXB6OENIdnpMTUNyZmhFRzlBWFp2U28wMFJoWUdheGNORTVPOEFMMXR4OGVaUGxDcG1aRjQxejAxQjdCNVp3V0RHc1hrd240U0Vyc196ZGxjYXhPN2RjdlBmNHhFYm5JcWc1RzJUR1gyUGFQNmRzWjcwYzdMTy1UZjRqbWRObWhmQkZ4Rlg0NzM4UkNlZkllaDRCT0dwUXVSa2N0aWNkWHNmUmlPM3BWdTd0cDRQQnpDWkN0MWRvY3YyMEZkUlVSaU9hOWNuQUpGalFjMzFBZXpfV2RQYnRfZFQyNmlERVNsMkRlbGZISlFVbFliQzVvOC1mel9MR0lWZGhsdVNLeTZxTmtLdXZjOFJPVXY0WjF2VkRWTTk4OGRsNmRIWGk3UFUwRjUteWlKR1hieGtDY1hfdXE0V3ZNTjZmN0xZNXNnMFI1OHZ6TFFreC03bFlWcGhjT2pUNW5PUVBudHJybjR3QUk1cnR6Q2hQaGJta2dQX2ttRHV1SDNFVTRrLUJ2TG83SE1Rc3BKbl9uZUlJc0MybTQtcV8tWVE0RjZFeG9FSDZuQjBzZVVmbVR2NFdMT25ZOGtwOFAyd2R2SUQtWEpGOFZPRDNGaUhFMGZJX2VsS2xxb2hhSdIBV0FVX3lxTE0zd0pXRFV6ajNiMDlBa3lEVjZwekVDZ0h5eDNPbzNFd3pwZ1JTY0ZLT0JpZXRXZk9DRHVuTzk3LW02X3hnSklDOUszbXpURkFrLXplNlA3SQ?oc=5",
+  "missiles": 0,
+  "drones": 1,
+  "id": "2026-12-05-int-ldouszbxpurkfrlxplnla3sq"
+ },
+ {
   "ts": "2026-12-05T12:36:00+03:00",
   "region": "ksa",
   "type": "report",
