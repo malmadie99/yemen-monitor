@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-06T10:07:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف لدعم الشرعية عبر صحيفة عكاظ",
+  "title": "منطقة الرياض: اعتراض وتدمير مسيّرة، صباح الأحد",
+  "summary": "أعلن التحالف لدعم الشرعية في اليمن اعتراض وتدمير طائرة مسيّرة أطلقتها المليشيا الحوثية باتجاه الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjVPUlpLZWYzSm5lNDZyeDlIS2o3dTBFcGdXaFlqT2RITmw1TlRsdTF5aDdfVXdhVlZtd1VjSWpwV0k5MUt0V1NHZWhTeE1INWc?oc=5",
+  "missiles": 0,
+  "drones": 1,
+  "id": "2026-12-06-int-wv0k5mut0v1nhzwhtee1inwc"
+ },
+ {
   "ts": "2026-12-06T08:54:00+03:00",
   "region": "yemen",
   "type": "report",
