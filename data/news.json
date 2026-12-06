@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2026-12-06T12:04:00+03:00",
+  "region": "ksa",
+  "type": "report",
+  "kind": "other",
+  "source": "جريدة المدينة",
+  "title": "اعتراض وتدمير طائرة مسيّرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه المنطقة الجنوبية",
+  "summary": "نقلاً عن جريدة المدينة.",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FTEJqWWFLVmZzUk9ncDBRWUlhRXNJRWJQcTJwbUlHR2JORTQyWGhVMmlhUXdlN2pERFIwRmlRNHBYNk1wbzZ3ZGs1UUZsU3NsajFDM0hBVdIBV0FVX3lxTE5FTEJqWWFLVmZzUk9ncDBRWUlhRXNJRWJQcTJwbUlHR2JORTQyWGhVMmlhUXdlN2pERFIwRmlRNHBYNk1wbzZ3ZGs1UUZsU3NsajFDM0hBVQ?oc=5",
+  "id": "2026-12-06-ksa-z3zgs1uuzsu3nsajfdm0hbvq"
+ },
+ {
   "ts": "2026-12-06T10:07:00+03:00",
   "region": "ksa",
   "type": "official",
