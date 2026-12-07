@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2026-12-07T19:20:00+03:00",
+  "region": "yemen",
+  "type": "report",
+  "kind": "other",
+  "source": "صحيفة سبق الإلكترونية",
+  "title": "507 عملية استهداف للحوثيين خلال ساعات وتحييد 92 عنصراً في عملية «فجر اليمن»",
+  "summary": "نقلاً عن صحيفة سبق الإلكترونية. رواية طرف واحد.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2TFpJb3dvQ0hCSTRBblpwRnR1Y281MjZsNGZmN2I5Y1ZKTXhSVUlrNmJZLU9NaEM3cFZwTm1fVmNrbDgwODF3?oc=5",
+  "id": "2026-12-07-yemen-aem3cfzwtm1fvmnrbdgwodf3"
+ },
+ {
   "ts": "2026-12-07T17:46:00+03:00",
   "region": "ksa",
   "type": "official",
