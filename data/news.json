@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-09T02:48:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر جريدة الرياض",
+  "title": "منطقة الرياض: اعتراض وتدمير صاروخين باليستيين، فجر الأربعاء",
+  "summary": "أعلن التحالف اعتراض وتدمير صاروخين باليستيين أُطلقا باتجاه الرياض، مشيرًا إلى تسجيل أضرار مادية بأحد الأبراج.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xZlNjNW9wOHJRM2FOczBPdldUMEk5WnhJVDQ1MDkwbFM2QVliNm90MlRQM1VNUm1kUUVLd2pPUkptcnZYN1l3?oc=5",
+  "missiles": 2,
+  "drones": 0,
+  "id": "2026-12-09-int-um1kuuvld2ppukptcnzyn1l3"
+ },
+ {
   "ts": "2026-12-09T01:28:00+03:00",
   "region": "east",
   "type": "official",
