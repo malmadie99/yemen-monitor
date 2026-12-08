@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-08T23:49:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر صحيفة سبق الإلكترونية",
+  "title": "جنوب المملكة: اعتراض وتدمير مسيّرتين، ليل الثلاثاء",
+  "summary": "أعلن تحالف دعم الشرعية عن اعتراض وتدمير طائرتين مسيّرتين أطلقتهما ميليشيا الحوثي باتجاه المنطقة الجنوبية للمملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNTRfYzdsNWl5V2VPV09FMXZ1YzVEekFkWk85bXkwcjZMcDFvSTU1dFN1QnM1YkRvRlFJTkM5SmNUb1V3X2FV?oc=5",
+  "missiles": 0,
+  "drones": 2,
+  "id": "2026-12-08-int-ykrvrlfjtkm5smnub1v3x2fv"
+ },
+ {
   "ts": "2026-12-08T21:51:00+03:00",
   "region": "ksa",
   "type": "official",
