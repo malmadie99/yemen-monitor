@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-08T18:47+03:00",
+  "houthiAsOf": "2026-12-08T21:27+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -55,7 +55,7 @@
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QX0laaU8zR1BXX1FENERFQWtmVzI4M0oxM1JIY1pka3hVeXZ1ajJIaDEzVzVROEg4b09Uekw4SW9XSTV0TXcw?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNRmpfR3pOdTBCT2daTTgzQ3BXeEZkbk1CVFdWRFpIRkxQemJjaTRVdHIyaUhFVmpPTkdDR3Z2cXBFNklrZi1JcHNZTmozLThLMVlZN1pPOGxsWFRqRklVcmVuelFYLWpEM3g4bV9HbzRGcnBEZTlCQkZ5R0xoeGNoX1JlcTZWamIxMmV2NXkydU16Z2MyUEdqZFBaNnpzZzFYMUNRREZOOHRzZlhzUkJqWTNLNjFPeXdES1FsTkJNdUxCeWhwemo5b1JLT2FIbVBiSmxNc2hDNjFqSmJZZFU2Mkc5eHpkLXpYM3R1VElURDJvZjJpODc1NG1UZjFLM2lGczFVc244cVdndTIyLVFNVEFrQzh1eHd5elRqTmFDX1kxOVd3QTdCcHF4M3U4RUZ5WmpRbi1HQmZvUzlEVGpSY0l6d1B4T09EMkJkY1E4ZHBpRVptVTdvTjFBMFJoUnRKcVZidVJOSURBVENvWG83TTlra3RBbEJkVzRTSGxraGM1NzVOS3dtNnRpM1F0LVdmMHpLQnhVWk80MG1BM1dwemdXUVZUeGFvVmFWdG9zZERpcXM3Y0ZGcHpXVQ?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -114,8 +114,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TcUl5UVZvMXQ0ckdRYU1MVXAwWGN5Q1JsR0lhU2JCY19kQ195VmVsMVU1ZmN1MkpxT1FBU1FORngtMFNXV0hKTk0tLTk3c0VudFZyS3p3?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-08T21:22:41+03:00",
-  "note": "إضافة تنبيه إطلاق صفارات الإنذار في جازان.",
-  "added": 1
+  "lastRun": "2026-12-08T21:35:47+03:00",
+  "note": "ما فيه تطورات مهمة جديدة.",
+  "added": 0
  }
 }
