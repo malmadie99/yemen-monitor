@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-09T16:15+03:00",
+  "houthiAsOf": "2026-12-10T19:02+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -52,11 +52,12 @@
    "2026-12-06": 101,
    "2026-12-07": 92,
    "2026-12-08": 249,
-   "2026-12-09": 52
+   "2026-12-09": 52,
+   "2026-12-10": 182
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMizARBVV95cUxQbmpIQTBSR2R2dWsyS3lnWjJoY3lGM3JWQTk3TUR2MTBLWlNnbDlnRzQwOFBFeVNDQlhoRzNldnNOQ3VDZ1hVdlNWcXpMTWtKOThBX1EzaEozNFEtSDJKUDRvSXdYTndZU09SQ1VvZDZfZUFKUWhDZU53NXIteVJKZEFuSnAyTDVaMHBhR3JwYmtLb0t5VEVqZndMc0kzWlV0bFUzakJMQWhmMXpVZjNzTm5ZQnNPaDRVR0E4MGxyWXduVUZuNTM0aGxIYXpRRUdDT0lyejdqbTBzUjhRaVFXRHk5SktvbGJVWDNTWU9ZUy1tNUN6dUZic0lLLW5neDhpME9vc0lTZi1sc093RVp1anN2Q01qTXZSU0dMYmhiNHlPQ29FYUJUWll2T3k0M0dUYVRlTFdacHVQaHdST1Z2MmV5TDZEQi0tbzhyVGpuQnNxa1N5QVhUUWItdVp6SG11UWZiX291T29Tc3gzRTRxVmJVUDU1cUliT0NwNkVRZXF3cmxQNEdBUlF0MFZMWm9jZVFXSW9kZUwxNF96RW1Lb2t2bGZVSGZUaWF2UlYxTUpLVmJXQ3NJOFBzbWZubkxybTN2eFJLRDFqckxCX2NieUR3TmZjWkMwODVNU0VxdnZwaHV0NE8yRkVaNjNESTB2aXRlODlLU0NCNVF4MTdIZU1MdmdBSXBHbVRuWHdXanZUbHdBUDVnUUExNFdtMjlDVUphZ3huYmpjUHd0RVJZZ21wbzJuTTVwR1BXWjViM25uNGxpSHFEZnhqcFI?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sRzc1OC1WWmJIb2VVaEZzTHFuRXNQa3ppVElSa1dOOHRXeWMwZENKX3N1U21qQTBhZ0hHMEdvX1YxNFVPb013?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -117,8 +118,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOZ0lFb1FDcEU3UFpHbFhmSER1cmJ1UUVmX2tVVDhfZVJCMldDaXZMYVRaVFJJUmo3NktlX2hkTWJram9YUk8wejAydjdmbms2MXhV0gFTQVVfeXFMUE5nSUVvUUNwRTdQWkdsWGZIRHVyYnVRRWZfa1VUOF9lUkIyV0NpdkxhVFpUUklSajc2S2VfaGRNYmtqb1hSTzB6MDJ2N2ZuazYxeFU?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-10T19:30:18+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-10T19:35:24+03:00",
+  "note": "أُضيف 1 خبر.",
+  "added": 1
  }
 }
