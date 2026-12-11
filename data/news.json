@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-11T06:16:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف العربي عبر صحيفة عكاظ",
+  "title": "الرياض وجنوب المملكة: اعتراض وتدمير مسيّرتين، فجر الجمعة",
+  "summary": "أعلن التحالف العربي اعتراض وتدمير طائرتين مسيّرتين أطلقتهما الميليشيا الحوثية باتجاه منطقة الرياض والمنطقة الجنوبية للمملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85cXR5VlpicHFUUUFiZUszS2QzUXplT0x5TzNQazRPVktMS2xRTVg2YnVMMTBTSWJDQm5LbFQ2VE5PeHViSXBkemYxa28wLVM2OFHSAVRBVV95cUxPNzltOXl0QUdYVmJSNmlyX0lIMnJQV0pkYmNSS3RWUm00N0JjQjN1WHFVbzdMRlBhT0FqajNfZDJqVGgwc1VXdE1CRmpBc0tnSm5MdFo?oc=5",
+  "missiles": 0,
+  "drones": 2,
+  "id": "2026-12-11-int-wc1vxde1crmpbc0tnsm5mdfo"
+ },
+ {
   "ts": "2026-12-10T19:08:00+03:00",
   "region": "yemen",
   "type": "report",
