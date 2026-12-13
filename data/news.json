@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2026-12-13T20:30:00+03:00",
+  "region": "yemen",
+  "type": "report",
+  "kind": "other",
+  "source": "وكالة الأنباء اليمنية (سبأ)",
+  "title": "تعز: سقوط ضحايا مدنيين جراء قصف حوثي، مساء الأحد",
+  "summary": "أفادت وكالة الأنباء اليمنية الرسمية بمقتل طفلين وإصابة 17 مدنياً جراء عمليات قصف وقنص نفذها الحوثيون على مناطق في تعز.",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xSnhmZUJDOWRVNzA3VDlsajQwZDNSSl9nUVA5VHFjTnd6SHVZUG1PYVl6OXhVbXhGLV96Y3pjLWptMUZnQ08ydzJlYnJ3MTFo?oc=5",
+  "id": "2026-12-13-yemen-lwptmuznq08ydzjlynj3mtfo"
+ },
+ {
   "ts": "2026-12-13T16:03:00+03:00",
   "region": "ksa",
   "type": "official",
