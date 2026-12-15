@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-15T14:48:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "المتحدث باسم التحالف عبر وكالة الأناضول",
+  "title": "المملكة: اعتراض صاروخ باليستي و6 مسيّرات، ظهر الثلاثاء",
+  "summary": "أعلن التحالف العربي عن اعتراض وتدمير صاروخ باليستي وست طائرات مسيّرة أطلقتها ميليشيا الحوثي باتجاه أراضي المملكة.",
+  "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNbFFUR2JfUmo5R0N0NnJTVXdZYXc3MzlQeXFOa3BQX2dWT0JOU2pMUDNaOUFkSnUtWUV3SXBDMzlpYnB0Zk04eldZVVdxLWhncEpWUW9KeGJITkotcDFXZnI3Tm82WlA0OW5hdVR5c0QxX29rSVBVRWpvWXJ0Y3lPeE1xUmxsbzhOT2pMS3M4ZFpCNTRfMGNoOTJmZVdrWnRFQ2JfZThaUWNJUG01d0h3clM3VjIxUG5HeGFLbW52ek9MZU5peTh2VnRHTU4zYUo2REJlNzZFMmN0bkFkU2tqQWtKR1VCNEVCSmFNZXhZUFVENHlELXJaTVFHWnpBMmVqOHRMMzFSenhUdUZPekc3VDhaZzIzNmVfZnoxZWxnVElTWmxEdEtCVXhTQzBzbnR1bkZNWk95MDZDQ3pSSWhOckpUV2FEbG5BazdUWmg1T2NHbDlqTXBDd0RWdzJhX0dBZnRXVDFrU1c3dVVMZnBYNDBiMkhoTkFfMkdPUGp1NnhXWHJKZHB2N0ExZ2pRcVg2OFNHZk9oWlJ5TzVSa3AyZ3dMSkhta29vb2thbWV1Nm5OckJGUkZ2R2liVUNRUUJUaFZSX2FIbTJ2SXNseFREZ3FQQXh4amE4RGhaeEp5Ty0xbl82blRWUnhEOHdTV3RVRzJzRUFlUEtkYk4xSEZWRFZTb284SkUxTUZfQTJrWFNTUmpIdTRj?oc=5",
+  "missiles": 1,
+  "drones": 6,
+  "id": "2026-12-15-int-skuxtuzfqtjrwfntumpidtrj"
+ },
+ {
   "ts": "2026-12-15T04:37:00+03:00",
   "region": "east",
   "type": "official",
