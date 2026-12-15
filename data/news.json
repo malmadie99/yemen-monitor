@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-15T03:35:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "الدفاع الجوي السعودي عبر قناة العربية",
+  "title": "منطقة الرياض: اعتراض وتدمير صاروخ باليستي، فجر الثلاثاء",
+  "summary": "الدفاع الجوي السعودي يعلن إحباط وتدمير صاروخ باليستي أطلقته المليشيات الحوثية باتجاه مدينة الرياض دون وقوع أضرار.",
+  "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxOVGVKVzRjRS1nOVZsNWJPNXhmb0pmbnFIbS1KT1owS1BpbnZVUUNIdVAxNXhrN3hQbWk4aWFRTDhfZTB5c2gxTmk5d0NheDB3VC1TZkxEcmJZcmhxN2FPa1NuWUZDU0NxWVdEZFZGSVF3Q2g4aEthYWJSM3hfbzNmVmNzY093UDQ1SnFiV3RFZ0JWX0tSZVlyc3Jnb19nWXVCVFo4Y3NaZVk2bjFCejI3ZmNXbEFtMF80dHJ3emxfZkUtQ1ZZTXBHbDk3RktBd2lLcm56MkJ5YzZicl9aQlpIWnc0NDY3U0FhVlgwNG04eVQ0dzdSeUpfVTRYU3pNRUhvVWh2am1CMGw4LVVhSmFOaWNMallrNUljc08xeHlOZTVHVjJ5d1Zsem0yd1BIYWZfbDl0SzFOUmNCMEpSdVBHVUM2Q0FvYVpyR1Q0amNMOTRRb2xZaDBrek1Ca2FjOG1BQUJYdG15V0VrOEJyS3hZc2UwUU1UOVhvMnFWOV9UcWxPNFZfbFVaYzRzdXZlMFBJZFN5bzNwZlB5T2NidDJ4d01Zbk9fTW1peEVwbmhTY3Q0ZHZLNDVyQVM0U1otbjhzV0xScHgzejZsNU5HcGhkVkMwV2xpVGpuZ0ZNSW9BYzBZM1RZazlubXhqVlotMkVXakFqZDNYWkI3dnRyRWxLTWU0QmR2M0Q3T2FfMXVESGpPZ9IBlwRBVV95cUxNOU9WbGp6bThnaDdjSjRCUV9VTWh5cnFyZjJ5QWowZGduSjNLWEx3NDRuNzRjcUt4alJ4ZGVDNG5DbnpscDZIN3ZFdG1FRmRkTDRTeEpjZ3RVa2FNRkx4WS14N0ZMS2tQOW03Xzk1SUNPd09YbHJjWmtxLWszWlRwSzZaLUxZU2NoWXdLb2R4c0IxeU9ScTV6dXh1MUNoN2hXTHUxZHBvSW9hak5rdmhmYnBYSkw3WU9nNElnV0NEV2ZJMjFVNkhOejFIVVllWUZIT2pSYk9Zb0RRVWxIMUJlcHN5YnN0a3Z5dVZXS01jckt1UGhFMmNiOGozdnRzeUdLeWVUZGpkUzIyYm5zcHkwTGVlbjB4Vm0xUUZxREYwdjhsdFNraFVVTXhmbHBVWUdyWUpfblhDei1pMi1hWjFGSEE0cE1ZMWtDYUlvZU9jSXJHZklGT0I3X0FjQndFVUdSSmgxVFZsdmdiM3dVRlAxZVV2Nms4WkdNTDlwSjZhTEZVaTlwbkRodHN1cHV2UzBKZndkSG15SDc0RUJVMlRyV3dybWU0c0VLMXp6ZWNhdmgtMjlvRExGZlg4LVdndGhsMDhfVGhtWTl3VlNjU0RHckl1Wk5UYzYzZGFrWmxJZ3RObWVNdGdESjJQa2JwTzNVSGMzWWZlcldJVGJ4ZWRKT2E3eWNwMlRPN0NDc0QydU41czNsc05V?oc=5",
+  "missiles": 1,
+  "drones": 0,
+  "id": "2026-12-15-int-mlrpn0ndc0qydu41cznsc05v"
+ },
+ {
   "ts": "2026-12-15T00:10:00+03:00",
   "region": "yemen",
   "type": "report",
