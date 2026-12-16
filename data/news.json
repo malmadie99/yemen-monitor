@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-16T10:01:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر صحيفة سبق الإلكترونية",
+  "title": "منطقة الرياض: اعتراض وتدمير صاروخ كروز، صباح الأربعاء",
+  "summary": "أعلن التحالف عن اعتراض وتدمير صاروخ كروز أطلقته ميليشيا الحوثي باتجاه مدينة الرياض صباح الأربعاء.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vT0dZX2YyOFIxc1dLUkhDRzQtSTlyNG1GM3haSGpITkpOczNnZC1JMlNQSV81Vk9CRTdLMGo4aTI5LXhIQmpB?oc=5",
+  "missiles": 1,
+  "drones": 0,
+  "id": "2026-12-16-int-vk9crtdlmgo4ati5lxhiqmpb"
+ },
+ {
   "ts": "2026-12-15T22:13:00+03:00",
   "region": "ksa",
   "type": "claim",
