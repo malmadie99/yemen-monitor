@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-16T17:46+03:00",
+  "houthiAsOf": "2026-12-17T17:21+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -59,11 +59,12 @@
    "2026-12-13": 211,
    "2026-12-14": 263,
    "2026-12-15": 313,
-   "2026-12-16": 254
+   "2026-12-16": 254,
+   "2026-12-17": 163
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzWWxQTUp6cFVfZFZpUmI2UElTMHAxMDc2Vk1hMXMzY1I1dHZXRk5sZ3lyM1NVNnVmNExvdkxDM1Nkc1ZoT0Rv?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMisgVBVV95cUxNOG56RDVxVm9UcXFTVlJGVzltWGFQYTJSZWNjOEg4NnpDWlg5UTVUNXgtQmxXRXZlR3k4UHBWcC1Cb05QeEhKOFNWellKOHFUVXhock1NbGhFRFFZZno2MUgtVkxWZG5YMTE5RXc3dlRJNkRDSmxBSXJIbUMxX3IxeDlpOWt6NkNCS29QTUF4SF9yMzVzWmhRVHltOHc2MW03U2hnS1psamcySXlUOXk1ODI3YzlIN1JTU1ZHdi1ya1pRUjgxV3U2OTFzdjJmSWVNeVBmcS0yOXluNGRuNHYyWnIyX3g0Y1RMcmRod25ITlZUaTBWbURyeEg3NG1qVjV1ZGhuM2R3dXViVHRwTXhwMkE5X2ZtbC1PQ21VNzBTRGUydmdmSDlnTHFDMnJGb2JDWjFtZ2dRM3d1NmFEX29JdDRyTHctdDdSSnpZaVlJdTdrcEZtcjlUOVVpQXgwOGlVc3VEQjZzUVUtVFZQNTFtY2RUX25aVHg1b0RvUmNuQzVtNVVVTHVKQm4zdjZaVExqX3UtOV96NkRkaW5tS3hzLUowMUJzbjFjb3k2QXJabnpVVVE0ZzdpUWZlT1cwX1dFRENVUGVBTGQtSk5oWkdmLTNZUVZqZlZtN0NUZ1A3cGhIN1JEQ29oWWpQZTF1MG1WdUFmTGtLbk9oRXdkY3pZbk9wc1lHZzU0dE1FbEJ4enVIS2N5MGRrZ2d0OGdsZFZ5YTFXdUxpeGpBWlpLVS1iZkdFeHF3N0JPeHJCbV84RXVuVW01dnRzZ0RDQnJtYlByTnlUTnZuWkJTNFlfMi02MkFKN3daeGxocWsza3VETkJnUlY1c1UyVTJ5TW0wVTdqcV9BMHl6ZVU5LUNYU2c2bTZDb0tHT2tPdFFkWEFjY0R4cnIxOGdBakI2WlpZc2RkaGc?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -126,8 +127,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzWWxQTUp6cFVfZFZpUmI2UElTMHAxMDc2Vk1hMXMzY1I1dHZXRk5sZ3lyM1NVNnVmNExvdkxDM1Nkc1ZoT0Rv?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-17T17:09:48+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-17T17:32:08+03:00",
+  "note": "تمت إضافة التطورات الميدانية في اليمن وحصيلة القتلى المعلنة من الجيش اليمني.",
+  "added": 1
  }
 }
