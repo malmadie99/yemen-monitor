@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-17T05:41:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف العربي عبر صحيفة عكاظ",
+  "title": "المنطقة الشرقية: اعتراض وتدمير صاروخين باليستيين، فجر الخميس",
+  "summary": "أعلن التحالف العربي فجر اليوم الخميس عن تمكنه من اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا باتجاه شرق المملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0Q1FMWUh6cTRtRmNxRzh1dzh0NmRKNDg2cVotRFo5S0NRUVh1UmlPYmhGZHljc3hDaEFrMjlCNlZ4aVFmS1I2Tm1xX29kZ29IbWfSAVRBVV95cUxNTUVfd3BXN1lIU1NfdjdZeFZ4emxnWVI3ZnJ6NmtucG9wZGJsNnZ4SDNyRUF3emRyRVVCVTdHdDI3RnNOWi1qYV85ZjBOSzNTcGdEMnE?oc=5",
+  "missiles": 2,
+  "drones": 0,
+  "id": "2026-12-17-int-owi1qyv85zjboszntcgdemne"
+ },
+ {
   "ts": "2026-12-16T17:46:00+03:00",
   "region": "yemen",
   "type": "report",
