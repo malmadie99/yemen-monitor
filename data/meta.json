@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-17T21:59+03:00",
+  "houthiAsOf": "2026-12-18T18:41+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -60,11 +60,12 @@
    "2026-12-14": 263,
    "2026-12-15": 313,
    "2026-12-16": 254,
-   "2026-12-17": 352
+   "2026-12-17": 352,
+   "2026-12-18": 616
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMingRBVV95cUxQSk96UkJPSHpZQ3Z6RXlIdU5XZEx6MDl5VVotZlhjc3ltLU1NamVEXzhEOWEzd2JGMndCOUhPeDVWa0RxTGY4RHBqUWJVbHhsODRSMVdFYWk2alBkUGRVMm04SG9xcXctdXBtMEo2WEw1QVkwUElwX0x4WmVPOUhFZkNWbkwtdzJ3aVZVcWpPeXFiSDR3SDEwa1hfakYwUWRNNXNQSldFT0I5bVFDYjhsc3FRWW5JRUdPbXgyMmFydzRkNUt4WWtmNDhmR0NVVW1LUW1PMzJUc3pDcDBpeTctSzlmUlJJTjFiMnNRZjBidG5QWTlJRjNZSXFZMFd2cGRCdUdHOFg5b0RwSEFVcHpJX2UtaG5zTGVnSjdFTmllM0w2c2lZUEtranhKcVAxMDhhRWxCbmpBQmVQM2dqcVhrNjRldDNVNGlWaDZ2dXNqTVJBTERmLW8zMElnVUF4LVRnY2w1a2NKaFk5YXpWVzdudHVGUlVkYlFYeV9VeW1YSWZjb3lJWm9YcFg3SnBXS0JFaGNNcVUzZXZzdlNLU3FrY3lpSlFUd09lbWxrcklEYW1yaFpqaWtmdjh1QXhqOUVSYlNFU2hNQ3REalRfNmpoeW9yNTVGZWtHa1VmTjE5NmlGaFVBTUR0MTg4VXEwSldPWF9naHZfNXcwY0hHWVROeVFpZFRkZWxQdElyWUlqZEt2WWFrUmFWblBCNzFoUdIBU0FVX3lxTFBlZG9abjhmZDdpOWlVZnZ1cy1aWTJCcVFnbGFHMnB6TldNRTFNd2FQWWI1VzktaEMzZFZGOGJCSE1GcXhwcVU5X3JXbXozVENwcXg0?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBib3hvQ2l0M1N6dVNLY1gzZGEwY2U0NDMwVnpkV3R5Q2psTXRxMEsxakJEZnR4aE1jcHhnekVPWlB3REFGaGxr?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -127,8 +128,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzWWxQTUp6cFVfZFZpUmI2UElTMHAxMDc2Vk1hMXMzY1I1dHZXRk5sZ3lyM1NVNnVmNExvdkxDM1Nkc1ZoT0Rv?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-18T18:41:47+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-18T18:54:15+03:00",
+  "note": "تمت إضافة تقرير الجيش اليمني حول تحييد 616 حوثياً وتحديث الحصيلة اليومية لليمن.",
+  "added": 1
  }
 }
