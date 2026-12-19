@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-19T22:43:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر صحيفة سبق الإلكترونية",
+  "title": "الرياض: اعتراض وتدمير صاروخ كروز ومسيّرة، ليل السبت",
+  "summary": "أعلن التحالف اعتراض وتدمير صاروخ من نوع كروز بالإضافة إلى طائرة مسيّرة أُطلقا باتجاه مدينة الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLRGpNNi1icEpHd2FMRlNjRWJOMEdUaDJud3g0XzUteExuT0hNWW1nMi1CRFBTZWc1NzNvd2pWcS1VRlFsbkdz?oc=5",
+  "missiles": 1,
+  "drones": 1,
+  "id": "2026-12-19-int-zwc1nznvd2pwcs1vrlfsbkdz"
+ },
+ {
   "ts": "2026-12-19T18:22:00+03:00",
   "region": "yemen",
   "type": "report",
