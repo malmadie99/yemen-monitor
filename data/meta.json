@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-19T19:20+03:00",
+  "houthiAsOf": "2026-12-20T18:00+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -62,11 +62,12 @@
    "2026-12-16": 254,
    "2026-12-17": 352,
    "2026-12-18": 616,
-   "2026-12-19": 402
+   "2026-12-19": 402,
+   "2026-12-20": 298
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNVl9FdmdONk5wX0VKajFBSUVQTDJueGQ1V0lTMXFhY3ZnMUhTTG10X1BWLUZJa2NXTDZRQ1ZCQ29qcjA5eExEbXA3Qy1KWklNREFoU0lYQVJxTTZPTTRRelYzSFlZUnNURkROYVBFUHJYN3Vfbl9JMzBRbUYzekZtbkxENFdvaFVoanVqN2NqY2FGS053bG4zUDZPYi14V2NEejJfb1Vpb0paZW9PZ1pZaXZjSms1bVdSRHp0QVlvdmdseGRfV0ZmeWZ2TlRkbGtYdWRYb2xab2FwaG5Oem42TlZPTDEteERNa3hNbFVXdTBlV3dreWxQbW55a1BfYlg0eWJOZl8zaWVHbTVhZ3F5aWdlRGl3bUg2WUkwcEFXWkZXaWZPMnhBSUN1Q2cyd2YtLVFnMmVRenJCOEFPdkszYTZZYldYMWVtbUM3Zm9pTnNselNJMkhNTUljOFU3cjZYOEEwZjlLc2pEZ0dob3VNcHZOQ2xaeGdVZjVESVhoT1NTM0l2WU5WbVJyMW5wM0RwU2VRVlRMS1pQQVBLZXEtZTFXMXYxa0lob1VsbHNxNUoxSXRmVkpDSk9CVkxkeXN0a0ln?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNb1pVdjhXY3VlLVpZZ2ZwY2dZLURRNkxuQlNRQVRhR1VCZUY3VkNOb29RMkc3LWI3eW1uX1VfazM3ZTc4anhOSFlTLXlOTTRkdTB4S0trZXU2M1dXNEdtQnQ0czlURWV3Y01DdDRBVWt5VkdVQXlEenR3M19iSnctcEx5WVVPWlRSRUdzLXFUYmV1aE5TUnFPcjJOZGtQeWRHdFlES1ZqaWk2QzhUcVQyVzdhMjFXc0UwajVQYlYwRHVOWjJGNkhNSFhnaDZGREtTX25SLVBCdnYwMHc0TVgwT3pLY2lrSVl3bHFScFo5TXRkMGViTnA4NzdMajJpZk1YU1V3dXFVaFNhOXFJcnMydTRqUWlQVllza0xFN3lBbE1qZFhrMVVkcWJzMHVzTGMwSVM1aGs1Zkg3WWpidmduNVVCZFRwZ1Y4Z1lKUUZ6cTBWUWZCc3FCejhqRFRLWktYV19rRkNkSTMyb0J2M1VMQzJMUWFqZmNfNXJlRnBIVTBGdlpJZ0xmV2pEUUVJc21aeEdsV1I4RUM2MGU1b2Jmbk9ZTEMzeXFQSTN4SUVSZ3FrTHZtNkJRQVpGNENaaThCWGxPYWRISFNfZlptOEJLMVpLQ0wzZ2t0aXJ5dERBMFZzc2xnTzJkMmtDMlFvQ0V2TUczN0kyN0lJTGN5MG9odmhJLV9Jc05ScGdxbEdITzJQS1RSYXdDTWpncHJWZTNucmphZlFkQzdwWEYtb21yb05FTTN3eEdzWS1PYkxhNkQ4SVQzYlUzc1FWUXBFWk1j0gFTQVVfeXFMT3hTMWhOdWw4WXVLQ2VlejUxNHBJeFhtQXVSV3BpXzNNMVU4S3FvU0x0dnRmak9CVW9DaHB5UGVKVTREamo4RWFIRFFySUVHUjE0MVE?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -95,7 +96,7 @@
   "ksaInjuries": 364,
   "ksaNote": "19 وفاة و364 إصابة بالمطارات حسب مؤتمر التحالف (15 أكتوبر)، مضافًا لها الحالات الرسمية المعلنة بعده: 6 إصابات في نجران (18 أكتوبر)، ووفاتان وإصابتان في حقل شيبة (21 أكتوبر)، ووفاة و8 إصابات في مطار الملك فهد بالدمام (21 أكتوبر). إصابات الهجمات خارج المطارات قبل 15 أكتوبر غير مشمولة",
   "ksaUrl": "https://sabq.org/article/ab8lehj",
-  "vehicleAsOf": "2026-12-16T17:46+03:00",
+  "vehicleAsOf": "2026-12-20T18:00+03:00",
   "vehicleDays": {
    "2026-10-11": 180,
    "2026-10-12": 380,
@@ -123,14 +124,15 @@
    "2026-12-09": 74,
    "2026-12-08": 74,
    "2026-12-12": 89,
-   "2026-12-16": 53
+   "2026-12-16": 53,
+   "2026-12-20": 67
   },
   "vehicleNote": "آليات وعربات وأسلحة حوثية دُمّرت أو أُعطبت، حسب الحصائل اليومية لمتحدث القوات المسلحة اليمنية من 11 إلى 24 أكتوبر (رقم من طرف واحد). حصيلة 18 أكتوبر قالت \"عشرات\" بدون رقم، و21-22 أكتوبر والأيام الأولى بدون أرقام، فالمجموع الفعلي أعلى.",
-  "vehicleUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzWWxQTUp6cFVfZFZpUmI2UElTMHAxMDc2Vk1hMXMzY1I1dHZXRk5sZ3lyM1NVNnVmNExvdkxDM1Nkc1ZoT0Rv?oc=5"
+  "vehicleUrl": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNb1pVdjhXY3VlLVpZZ2ZwY2dZLURRNkxuQlNRQVRhR1VCZUY3VkNOb29RMkc3LWI3eW1uX1VfazM3ZTc4anhOSFlTLXlOTTRkdTB4S0trZXU2M1dXNEdtQnQ0czlURWV3Y01DdDRBVWt5VkdVQXlEenR3M19iSnctcEx5WVVPWlRSRUdzLXFUYmV1aE5TUnFPcjJOZGtQeWRHdFlES1ZqaWk2QzhUcVQyVzdhMjFXc0UwajVQYlYwRHVOWjJGNkhNSFhnaDZGREtTX25SLVBCdnYwMHc0TVgwT3pLY2lrSVl3bHFScFo5TXRkMGViTnA4NzdMajJpZk1YU1V3dXFVaFNhOXFJcnMydTRqUWlQVllza0xFN3lBbE1qZFhrMVVkcWJzMHVzTGMwSVM1aGs1Zkg3WWpidmduNVVCZFRwZ1Y4Z1lKUUZ6cTBWUWZCc3FCejhqRFRLWktYV19rRkNkSTMyb0J2M1VMQzJMUWFqZmNfNXJlRnBIVTBGdlpJZ0xmV2pEUUVJc21aeEdsV1I4RUM2MGU1b2Jmbk9ZTEMzeXFQSTN4SUVSZ3FrTHZtNkJRQVpGNENaaThCWGxPYWRISFNfZlptOEJLMVpLQ0wzZ2t0aXJ5dERBMFZzc2xnTzJkMmtDMlFvQ0V2TUczN0kyN0lJTGN5MG9odmhJLV9Jc05ScGdxbEdITzJQS1RSYXdDTWpncHJWZTNucmphZlFkQzdwWEYtb21yb05FTTN3eEdzWS1PYkxhNkQ4SVQzYlUzc1FWUXBFWk1j0gFTQVVfeXFMT3hTMWhOdWw4WXVLQ2VlejUxNHBJeFhtQXVSV3BpXzNNMVU4S3FvU0x0dnRmak9CVW9DaHB5UGVKVTREamo4RWFIRFFySUVHUjE0MVE?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-20T18:52:18+03:00",
-  "note": "أُضيف 1 خبر.",
+  "lastRun": "2026-12-20T19:09:28+03:00",
+  "note": "إضافة الحصيلة اليومية المعلنة من الجيش اليمني لخسائر الحوثيين في اليمن.",
   "added": 1
  }
 }
