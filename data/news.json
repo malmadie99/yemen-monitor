@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-22T01:14:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر صحيفة عكاظ",
+  "title": "المنطقة الشرقية: اعتراض وتدمير صاروخ باليستي، فجر الثلاثاء",
+  "summary": "أعلن التحالف أن الدفاعات الجوية السعودية تمكنت من اعتراض وتدمير صاروخ باليستي أطلق باتجاه شرق المملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tU2hDRjBlVzloYklYU0F2X19WZUJHM2VYbmZKWVdEWTJ3eFRzcnFPdDQxajd2LWJkMEZQWlVJLS1UQkwySV92MkZXWlJKb0hmWUHSAVRBVV95cUxPNVdoV0pVZmZYaE01VmUtRHBvWTIzclJVMnZfTkNRUXR3SFdJVldoc09sSHBrYzMxMTM3V3dyMlVIUFJEemI3R1lUeGNZQkZ4LWRONUo?oc=5",
+  "missiles": 1,
+  "drones": 0,
+  "id": "2026-12-22-int-eemi3r1luegnzqkz4lwronuo"
+ },
+ {
   "ts": "2026-12-21T19:18:00+03:00",
   "region": "ksa",
   "type": "report",
