@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-22T11:53:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "متحدث التحالف عبر صحيفة عكاظ",
+  "title": "غرب المملكة: اعتراض وتدمير طائرة مسيّرة، ظهر الثلاثاء",
+  "summary": "أعلن تحالف دعم الشرعية عن اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه المنطقة الغربية للمملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QeXNCNG9DX3lGd0ZoMnB0ZFFiUFh3SnYwcjFXeERHZmQ2UHpaSjlYSEpfMFgzSVhmQkFNNE5qVHhNX3lXS01rT1I1Z1VRTkhBS2fSAVRBVV95cUxQYVpYM2FzWWRRQTI0djhKaThKZENZZDl2UjBfU3VFazJfMVJKQzhTWFhSLUhKOFV2cEVlSTVrc0wyb0EzampuYmdMUGdZZTNDcE1UVGM?oc=5",
+  "missiles": 0,
+  "drones": 1,
+  "id": "2026-12-22-int-zampuymdmugdzztndce1uvgm"
+ },
+ {
   "ts": "2026-12-22T08:45:00+03:00",
   "region": "east",
   "type": "official",
