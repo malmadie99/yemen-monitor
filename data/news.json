@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-23T01:41:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر صحيفة سبق الإلكترونية",
+  "title": "غرب المملكة: اعتراض صاروخ كروز ومسيّرة، فجر الأربعاء",
+  "summary": "أعلن تحالف دعم الشرعية اعتراض وتدمير صاروخ كروز وطائرة مسيّرة أطلقتهما المليشيا الحوثية باتجاه غرب المملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwU2xjVmJYNUk2V1RkNDF4YTFhMC1XWG5rSldBRll0LWg5RG9fcV9VMlRFZEZLU04wNW9aTEdaOEhoNTV2T2Rr?oc=5",
+  "missiles": 1,
+  "drones": 1,
+  "id": "2026-12-23-int-u04wnw9atedaoehontv2t2rr"
+ },
+ {
   "ts": "2026-12-22T18:11:00+03:00",
   "region": "yemen",
   "type": "report",
