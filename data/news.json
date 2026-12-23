@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-23T13:13:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر وكالة الأناضول",
+  "title": "الرياض: اعتراض وتدمير طائرة مسيّرة، ظهر الأربعاء",
+  "summary": "أعلن تحالف دعم الشرعية اعتراض وتدمير طائرة مسيّرة أطلقتها الجماعة الحوثية باتجاه مدينة الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNSHFZdFFBY1RXLWpQQ1FjRTR6aU5YV05VV2FPcTFJOEtJajNQNXI4RGdLOXVaQ3o2cHhvamgtQnV0Yk1qUjh5cUNic3BabHBaMTFtUlA3N1pTMWpYZkJKYkxYcFZXc1dkemNLdUdqYVZQcHFWZVJFN20zNTRURDN4NWtmS19QT1h0a0FQaS02UHVoQVFucGFEMzNFNzVKOGd5VFVyVi0yLXFheHd6SG1QOHVnUVhGQ2JJU0hnNF9DU0lVRWl4VWZtSUpXU3AtdkxqZkh2TFZTcl9paFF0WmpLV3dCNy1waDUzT3E4TFNWT2F3RXZzSDdvc2dGRkRjSzV3OVN1cDloWmkzdlpwNTBlT2hKc081ZkV3X05vZENIU2FLSFNLaHhyM09hYlBTTk1LdVZYbTFPc0RNN2FrQTRaa1d1Nlc5eXVFUGpnUHczRndVdDJIdkpUUHFxaTBFSkx2QVBoUWc1aGFiMTJvSzZKRUlFT3g2UmZCdzNGWWhFXzJxc2c4Y29lZTNSTnZIRUdFV0JMdkpMRElJN1Z4VUxzN21TbGVQT0QtQVd5X1Q4YVpRUW5aUjlmNnREWlFUd0JuMzRBd2h1OTdYek5POHd6dFNvQVpBTURVNTc0YmN0aktQZ3JWVE1vSUhKTWE?oc=5",
+  "missiles": 0,
+  "drones": 1,
+  "id": "2026-12-23-int-0ymn0aktqz3jwve1vsuhktwe"
+ },
+ {
   "ts": "2026-12-23T12:33:00+03:00",
   "region": "ksa",
   "type": "official",
