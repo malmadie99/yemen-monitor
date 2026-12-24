@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-24T05:03:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر جريدة الرياض",
+  "title": "المنطقة الشرقية: اعتراض وتدمير صاروخ باليستي، فجر الخميس",
+  "summary": "أعلن التحالف العربي اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه المنطقة الشرقية فجر الخميس.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VN2pyVUN2Rk1IbHdobHYxeHdiRVFVS2xGUnYxbGhraV9CT0lpWW9sVEYydHZkbjc3RkZlS2ZzNXlRVzRuMEZJ?oc=5",
+  "missiles": 1,
+  "drones": 0,
+  "id": "2026-12-24-int-bjc3rkzls2zznxlrvzrumezj"
+ },
+ {
   "ts": "2026-12-23T18:54:00+03:00",
   "region": "yemen",
   "type": "report",
