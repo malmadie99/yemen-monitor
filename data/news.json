@@ -11,6 +11,19 @@
   "id": "2026-12-24-yemen-nsgpxqk1vs1rhwtbrufiwblk"
  },
  {
+  "ts": "2026-12-24T15:06:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر صحيفة الشرق الأوسط",
+  "title": "الرياض وجنوب المملكة: اعتراض صاروخين كروز ومسيّرتين، ظهر الخميس",
+  "summary": "أعلن التحالف اعتراض وتدمير صاروخين مجنحين وطائرتين مسيّرتين تم إطلاقها باتجاه العاصمة والمنطقة الجنوبية.",
+  "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxNdERtSDRVZXRGM1JCdVBuNDBwZW5XaVZsTVEzaTF2SWY3MmNrNlk0ZExIMXVITFdUb1RvMTUxSjFEdXdDNm0yQ0lrX0FFMWRaT0hneXdrNTdNRU5xdEh1blQtYjVxdkh1akRKa2JaMFR2VnRWWHI4NmN2RkItWkxaaWstQ0JsRWZBMFl0aHdoMFZCZVNtalZSN1NxbzVubGwybV9HTjhSLS1ZWFY1bmFIVHBBNWpKNHZZYlI1dEF4OXdyRWpSRF9ISUlpN3ZIUGlJc1VZcW1NaXNSOXZzVXFjSVRZR0JuTmNpVEFYRzhBMm94dm54ZFJOMmNuSThSQ2NLQ1Q4SUFQVkdNWDRvclFmeTgzbUVFN01BNkVTQXFlOUpNMmxVbmtTZjVyZDg0NW9BQ2RvNlQ5WnFQalZMMDZ3QlpMNTRYbWRPWnd0eDJ4UVV1aVgtSkRwSi1aLXNJelBtQ041Y242M2g4TjZGbmxtRG5qdjFBRGQwZzdtS2JEbDJYVHpFRlhZTVNUWkkyRnpXa1lHQ2NmdzlWeHRQSUE2ZWlKQVNySUdva2NjLWxpS0JmUER4WU1nc2s5aTY3bHlYQ1hhNTlSbW5vbVV1RWtWR1ppVkNqSUJVVEZEWkxxYUdqMkhNaFdsNkJ1UjFyU3lpbExNaUN2Sll0UnAxUjNsV2JPMHJ3ZWdWbWp1Wkd2UUxnSlVKRjdCeG5jNHZ6WkppN2tjbEViMnllR2hWdlpXZk14RGx5RWo4LVg1VG1GMFFBSXlmZDFWQk1fNmctbVBBZlZ0WDZ6MXJFcGFLdlF5eElZZWpVU2ppeFFyeEh2SUFTWjRkQklFbjBRLVR6RF84cjJhSS1QekMyS2ZLa1otQVY3anA0MWhDd2RNUFhrTW5INW5mSGZn?oc=5",
+  "missiles": 2,
+  "drones": 2,
+  "id": "2026-12-24-int-mwhdd2rnufhrtw5inw5msgzn"
+ },
+ {
   "ts": "2026-12-24T10:19:00+03:00",
   "region": "east",
   "type": "claim",
