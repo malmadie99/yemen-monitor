@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-24T15:54+03:00",
+  "houthiAsOf": "2026-12-24T17:36+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -71,7 +71,7 @@
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VM2FhSy1uZFJsbS1KOXlDc3RhcjN5UW5UX1VuUXMzSjVyeTg1bVd1WDkxVTEyeWhnbVJuZE9EdDhyTlB3OHhUTURaVXU2NlFiRkVNT0VB0gFUQVVfeXFMT0RUaHY0RldOWnY0ODV2Y3lVcnJJNG5raFFSUDRabVZ4bVZpVElPVVhWdFlFVmVxeU1WZlhpVF9TZ3JKdnkyM2JDbXVfMlZuczU0Q1dH?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNY0ZPc3Zkb3NNLUVVYVBjSGJQdFNsMnI5dlkzVk40SDNpczM3cTA5NlAwRmJ3cUVVa080NWF5RkJyS2hjNGt4MFpvR3ZHUlFQSlkwX0pIVnVFUWJUNDZ5cXhKdDBxZV8tWWFpVVZ1bm5talBPZUM3RFdkUWRxNkFKVU5JZ0hpcmluSkZ3eFVHT1FlQ3hCQU9IRlFvci0xcnpVSTNGWVBxNDlQdGpVSjJRSmdMVm9QbDJDU2Z3WHNXY1owMWVkQXRZTjBWdHFjeHNuaGdsRS1WNWFZcGxEcGhOVUtJOFMwdjkwU2x5WVVQRHI4OWdnX0tHYXdxOHhPUmlGelVhS2Fob203aDlDY1Q4MGhfWWp4UWFOcDBfZHlHMnlrMC1vVXZkUXM4M0Y4Mk1nbHBNTy1sTDgzeW9KUWQxUGtvdlp3cmxhSFlwRzM5Qk9rZFc1bHFzRXRuRm5qVXZkekgxcUF6TXYycDhVYVpQNV9zbEhVMl96ckRGRi1QRW0yNWY5azRORXZlUGJOZUE3bGhtZ3JnejlQV3NoclRxUThtRHdzQzdCX3ZXQWUwd1kzNlVZRHZ2ZUNESjdleDRZVW5WdnpDMFA3RXlRQ21nSGpXQk1VS1RhWTBRUFIwblk?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -135,8 +135,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNb1pVdjhXY3VlLVpZZ2ZwY2dZLURRNkxuQlNRQVRhR1VCZUY3VkNOb29RMkc3LWI3eW1uX1VfazM3ZTc4anhOSFlTLXlOTTRkdTB4S0trZXU2M1dXNEdtQnQ0czlURWV3Y01DdDRBVWt5VkdVQXlEenR3M19iSnctcEx5WVVPWlRSRUdzLXFUYmV1aE5TUnFPcjJOZGtQeWRHdFlES1ZqaWk2QzhUcVQyVzdhMjFXc0UwajVQYlYwRHVOWjJGNkhNSFhnaDZGREtTX25SLVBCdnYwMHc0TVgwT3pLY2lrSVl3bHFScFo5TXRkMGViTnA4NzdMajJpZk1YU1V3dXFVaFNhOXFJcnMydTRqUWlQVllza0xFN3lBbE1qZFhrMVVkcWJzMHVzTGMwSVM1aGs1Zkg3WWpidmduNVVCZFRwZ1Y4Z1lKUUZ6cTBWUWZCc3FCejhqRFRLWktYV19rRkNkSTMyb0J2M1VMQzJMUWFqZmNfNXJlRnBIVTBGdlpJZ0xmV2pEUUVJc21aeEdsV1I4RUM2MGU1b2Jmbk9ZTEMzeXFQSTN4SUVSZ3FrTHZtNkJRQVpGNENaaThCWGxPYWRISFNfZlptOEJLMVpLQ0wzZ2t0aXJ5dERBMFZzc2xnTzJkMmtDMlFvQ0V2TUczN0kyN0lJTGN5MG9odmhJLV9Jc05ScGdxbEdITzJQS1RSYXdDTWpncHJWZTNucmphZlFkQzdwWEYtb21yb05FTTN3eEdzWS1PYkxhNkQ4SVQzYlUzc1FWUXBFWk1j0gFTQVVfeXFMT3hTMWhOdWw4WXVLQ2VlejUxNHBJeFhtQXVSV3BpXzNNMVU4S3FvU0x0dnRmak9CVW9DaHB5UGVKVTREamo4RWFIRFFySUVHUjE0MVE?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-24T17:18:31+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-24T17:38:43+03:00",
+  "note": "إضافة إعلان الجيش اليمني حول خسائر الحوثيين في تعز.",
+  "added": 1
  }
 }
