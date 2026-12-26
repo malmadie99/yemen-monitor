@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-26T15:12:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر صحيفة الشرق الأوسط",
+  "title": "الرياض: اعتراض وتدمير صاروخ كروز، بعد ظهر السبت",
+  "summary": "أعلن تحالف دعم الشرعية في اليمن اعتراض وتدمير صاروخ كروز أطلقته ميليشيا الحوثي باتجاه مدينة الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPV0ZUTVdqMVlZZDBUSEVOdGZDNUlNS212aWpkdWdqZGtWTXl4S3JYZGlNRmZNUTB3X1lGblotSTVCMDlqNGZxTmE0bEYxaWxYUnE2Xzhockp1WndnY05ZT09yNjIwel9TM3dKc0VWcTZ0cG1OUmd5bVQxZ3pBanNLeWlISXJ5aHptbXFBRV8xTFZZTklmOHdiVUw1NmhFZFdPRGM0UzJYSFFyQTVKdEFiYTFHOTh2cWt4dUljY1lSRElibF94WWtUdTA2RGhqTmRiLXBsLWdRQmhnbWZIZEsxMnhreW9icEM4VDhJalhQdmtqOGl0V2dpZS1FQVREQnZpcEtqR2lTRU5vSFl5ZHFWLXJJM2FfbTkxS1FSQXloZkRMTkE1dWdLSUZUOVNKQTFoRWFkUkp5Sklaa0dIUkNGbTlfSmQ1c3RtbGF2OWcyd2RkNjhpc3ZBYTZtTGpGWGJGQ0tUNmFaS2VhMW5LSjRWODY4STJqa0N6SE9GZl9PbGlUM3lLbEpYbVp6ekw4bW95MFNWZWc0QUU2MkdKc2htUGpmU3NxYUhMTnNUdkFZOXlqamRjTE9ZVFZna1gwNGRqZ2psZ1Z4UGdKWE1RWDRtSi1fZkhaS1kzZnJFVWlPd3lsTW5lckNtVVdscExzMDlTMlhwTEtmZVhTSDVFOWJNV2Y5UGVVQklKZzB2ZV9PRENxMHRtcjZPN01WdnVxRG56NkFIWkhJMEY2YkwzdHlVQlF3SUVBQjRJcFp1dDcxV3ZUbFUteUJQa0FrLWFmWkk3a0J3d3JMSnFCOWxweFFla21jcG9jaGs?oc=5",
+  "missiles": 1,
+  "drones": 0,
+  "id": "2026-12-26-int-msnfcowxweffla21jcg9jags"
+ },
+ {
   "ts": "2026-12-26T13:03:00+03:00",
   "region": "yemen",
   "type": "claim",
