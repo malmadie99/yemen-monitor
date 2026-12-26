@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-26T17:48:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف عبر صحيفة الشرق الأوسط",
+  "title": "المنطقة الشرقية والرياض: اعتراض وتدمير 4 مسيّرات، مساء السبت",
+  "summary": "أعلنت قيادة التحالف اعتراض وتدمير أربع طائرات مسيّرة أُطلقت باتجاه الرياض والمنطقة الشرقية.",
+  "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOUTRvakxMMzRxc0s0ZXVlWmRkTnJhbUI2azhsSkFwM1Z1VUwtUzlEQ0J0QUtuLU1nTjY1TFkxODNPUGxXblRZUEpBMTJIOXMzdDRlc2IyYTFHTUNfZS1nZnFENWNvbVlwMjA2VWlGTG1raVJmYkRETFBsV09HbHBNNDZWS0dsUUFieV9LWnJNNTFZeU5nN1daUVNuY0ZEWlc5U3oyUElyblFGMWw4YmtVZFlVNENFUEJ4d2UtYzZncFpzdEFhbnR3RGR3MG9MLTZYemFJZXdrd2xaN2xqS2Z4aHhtUHUwb2UzdVFQTVpfZlV4aUZrSmo5UmtRYmR0R3NyTFUzTTNtRU5oYi1QbjcxSVRDckx4RjNselA1MG1pWVV5dlM3bjJSMXdaYUFYUzVWOWtGUkE4ZUZoeGh4NlA1VHk1eUk2d18zWlpSRDZGMkVLRng2ZXdUUnkzc0RINWhaUEMyQ3JUdzZUMHBXeUVKczBtTWJSaDVtSHFCUFdWS2tXTXNuWnFNZ1NFeHl3UEVQUnBYajllOVFzRWwyYlZiYllwa0J2TXNlTnoxN3lLblBjOEd0d3FsQXlfd0ppRFNUTWlPdVBJUmR1ckk4aXVZSFRRbmRDSHlRZ1Zpc0EweUs1Q3U0YUFscC14VXpTN0w2YWNtYmFVMkd1Nm8zYTQ5akFwRTUzQXhLLXlsbjF4RVhWbW5tc21EMmhJSFM5Zw?oc=5",
+  "missiles": 0,
+  "drones": 4,
+  "id": "2026-12-26-int-f4rvhwbw5tc21emmhjsfm5zw"
+ },
+ {
   "ts": "2026-12-26T17:36:00+03:00",
   "region": "ksa",
   "type": "official",
