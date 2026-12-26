@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-26T16:45+03:00",
+  "houthiAsOf": "2026-12-26T17:30+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -73,7 +73,7 @@
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxOazNGUFF0VW5yYnhHWjZWRU9XUjJFTE1pS19fQXpvMWZIVkhraGN6VEdvNzhZeHdpa3hlTDFDU2JmdEhHSlNqNHZLckxZWEFFdVZLT2VoN1ZTSzBZX25SOEdLc0FhTTZIS1JNZmFkbTlNa0dPX1dfRlFTbjNCV1p1TTZSUElQSGh1NTNVNzdXbnlBdGJuMTVPdjg2UGs2Sy1yampmcnM0b3F0bDNhRGFveXRIM3lJQjhPWDFXOTgwN1pkRldQa3BLZE9QVHlMSV9wLVdMM0VqNHZBVXVVRDVBbmk2X012NVhHTkg5M0x1MjN5el9Od0RPTXpoOV9QNTFTTFR1REtjR0s0MmYyVENzcExqWHFjZTdxbDU4WG9hX2pkelB3QU8xTWJSRGwxVF9UeTV4UUY4MnZaY1ZnT19ucUxlM2hJM2x2ME1Lc21jWkJRWThyay1MZERfR3RfdXBUbmNTU29QTVR5Yl9uMDc5MHNQdmlHcm5SNnZKREh0T0F5Xzc4UlJpR29kTWRrNWpUMXBncWJZSzZ0QjJ0NVNxdk1PbHk0a1hkeGdyVzlCTC1wcWF5S3ZDTzdIb0RmTTUxT2tfdGRSLW5ybVE3bTBPcEY3emlpX29ZVjFVZE9JbzVyd21SQ1hQTDYzdUROSlBGdlBza0pPY3h6Y25CaXM1NmFvbW4tbFJtOFdnUFIwYVdsTGFGLWduQXl0VzVuQXZOQXJWN1dPQ1N6enA5c3UtN3RUU01PYldsdzREei01LXh5YTVQYnh1cXJvdGVtQzZPekxBNEc2UXZ4aW0yci1kMDk0S2FGS1I0N09Pdy0xX09hX2c1dnpSYTFrc3M3SGt6S3RZQjU3NnVpZUXSAVNBVV95cUxPeHQ0UGk5MUdrUHhKSWE1ZkZSb0Z3UU5FUWpEMmk1SUxnNy00Z0M0eExFSndmYkczZ0tFbUVWV1drdl9qZnpwQktVX095LWJZWmk0OA?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOMmttQkQ5ZWNEU2dNRGRHcjVtZjAwSUdYQXZvSFdsR1NLbjZ6UVo3MHpfQ1NBSWpKdFNGMy1UZUctOUgwS3JGODdlSExNUUdjTExYY20xRmhhSEg2ZmRiMXBRejVJd3VzaHdkeUM3VVNmdnJtVVZZMWc3dGFqNnJub3l5UWstU0JZdU1faGgwVG1NUFFnTnJ6VURLTHNERThYUTZlaG8wN2l2dEYxMFprYW9VaUVRSVdaSVhQX0lLV0ZoMmFCYU8yMG5FcldnREVnbEd1OENWWFREcTBTdmdPSXRIV3FxbWZRZ0s2SFZGQUpvcHI0WWpPeHNpd3JET0liUVp2WG90ang3MFhTTzlRYVg0LThfb3d4ZXdnMkUzXzVVMU5XUVk5bVlfdjB3WlZkUDBmQUswNUlFUjN3VW02Ym9DVzF1LWlZRVpWS1E1SkluWno1SWw0RGZTQmRSVktMZ3d0U2d6d1dYdGlONGUtcDhvNTY5SzZMbHhnNC1lUGdvZ3NpRHYxU0dwallsZFliWkxEbURCTFozX2kzWWRrbGwtN3Rndk5EZ3ZEM3lPQ1doVEpKWHFDOEhHcVRTeTBRV2ZiejhFczVYSndTN0gyZUNQTVBEN0dMZFE?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -102,7 +102,7 @@
   "ksaInjuries": 364,
   "ksaNote": "19 وفاة و364 إصابة بالمطارات حسب مؤتمر التحالف (15 أكتوبر)، مضافًا لها الحالات الرسمية المعلنة بعده: 6 إصابات في نجران (18 أكتوبر)، ووفاتان وإصابتان في حقل شيبة (21 أكتوبر)، ووفاة و8 إصابات في مطار الملك فهد بالدمام (21 أكتوبر). إصابات الهجمات خارج المطارات قبل 15 أكتوبر غير مشمولة",
   "ksaUrl": "https://sabq.org/article/ab8lehj",
-  "vehicleAsOf": "2026-12-26T16:45+03:00",
+  "vehicleAsOf": "2026-12-26T17:30+03:00",
   "vehicleDays": {
    "2026-10-11": 180,
    "2026-10-12": 380,
@@ -136,10 +136,10 @@
    "2026-12-26": 134
   },
   "vehicleNote": "آليات وعربات وأسلحة حوثية دُمّرت أو أُعطبت، حسب الحصائل اليومية لمتحدث القوات المسلحة اليمنية من 11 إلى 24 أكتوبر (رقم من طرف واحد). حصيلة 18 أكتوبر قالت \"عشرات\" بدون رقم، و21-22 أكتوبر والأيام الأولى بدون أرقام، فالمجموع الفعلي أعلى.",
-  "vehicleUrl": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxOazNGUFF0VW5yYnhHWjZWRU9XUjJFTE1pS19fQXpvMWZIVkhraGN6VEdvNzhZeHdpa3hlTDFDU2JmdEhHSlNqNHZLckxZWEFFdVZLT2VoN1ZTSzBZX25SOEdLc0FhTTZIS1JNZmFkbTlNa0dPX1dfRlFTbjNCV1p1TTZSUElQSGh1NTNVNzdXbnlBdGJuMTVPdjg2UGs2Sy1yampmcnM0b3F0bDNhRGFveXRIM3lJQjhPWDFXOTgwN1pkRldQa3BLZE9QVHlMSV9wLVdMM0VqNHZBVXVVRDVBbmk2X012NVhHTkg5M0x1MjN5el9Od0RPTXpoOV9QNTFTTFR1REtjR0s0MmYyVENzcExqWHFjZTdxbDU4WG9hX2pkelB3QU8xTWJSRGwxVF9UeTV4UUY4MnZaY1ZnT19ucUxlM2hJM2x2ME1Lc21jWkJRWThyay1MZERfR3RfdXBUbmNTU29QTVR5Yl9uMDc5MHNQdmlHcm5SNnZKREh0T0F5Xzc4UlJpR29kTWRrNWpUMXBncWJZSzZ0QjJ0NVNxdk1PbHk0a1hkeGdyVzlCTC1wcWF5S3ZDTzdIb0RmTTUxT2tfdGRSLW5ybVE3bTBPcEY3emlpX29ZVjFVZE9JbzVyd21SQ1hQTDYzdUROSlBGdlBza0pPY3h6Y25CaXM1NmFvbW4tbFJtOFdnUFIwYVdsTGFGLWduQXl0VzVuQXZOQXJWN1dPQ1N6enA5c3UtN3RUU01PYldsdzREei01LXh5YTVQYnh1cXJvdGVtQzZPekxBNEc2UXZ4aW0yci1kMDk0S2FGS1I0N09Pdy0xX09hX2c1dnpSYTFrc3M3SGt6S3RZQjU3NnVpZUXSAVNBVV95cUxPeHQ0UGk5MUdrUHhKSWE1ZkZSb0Z3UU5FUWpEMmk1SUxnNy00Z0M0eExFSndmYkczZ0tFbUVWV1drdl9qZnpwQktVX095LWJZWmk0OA?oc=5"
+  "vehicleUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOMmttQkQ5ZWNEU2dNRGRHcjVtZjAwSUdYQXZvSFdsR1NLbjZ6UVo3MHpfQ1NBSWpKdFNGMy1UZUctOUgwS3JGODdlSExNUUdjTExYY20xRmhhSEg2ZmRiMXBRejVJd3VzaHdkeUM3VVNmdnJtVVZZMWc3dGFqNnJub3l5UWstU0JZdU1faGgwVG1NUFFnTnJ6VURLTHNERThYUTZlaG8wN2l2dEYxMFprYW9VaUVRSVdaSVhQX0lLV0ZoMmFCYU8yMG5FcldnREVnbEd1OENWWFREcTBTdmdPSXRIV3FxbWZRZ0s2SFZGQUpvcHI0WWpPeHNpd3JET0liUVp2WG90ang3MFhTTzlRYVg0LThfb3d4ZXdnMkUzXzVVMU5XUVk5bVlfdjB3WlZkUDBmQUswNUlFUjN3VW02Ym9DVzF1LWlZRVpWS1E1SkluWno1SWw0RGZTQmRSVktMZ3d0U2d6d1dYdGlONGUtcDhvNTY5SzZMbHhnNC1lUGdvZ3NpRHYxU0dwallsZFliWkxEbURCTFozX2kzWWRrbGwtN3Rndk5EZ3ZEM3lPQ1doVEpKWHFDOEhHcVRTeTBRV2ZiejhFczVYSndTN0gyZUNQTVBEN0dMZFE?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-26T17:26:22+03:00",
+  "lastRun": "2026-12-26T17:33:48+03:00",
   "note": "ما فيه تطورات مهمة جديدة.",
   "added": 0
  }
