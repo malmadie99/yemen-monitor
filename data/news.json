@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2026-12-27T18:15:00+03:00",
+  "region": "yemen",
+  "type": "report",
+  "kind": "other",
+  "source": "المتحدث باسم القوات المسلحة اليمنية عبر جريدة الرياض",
+  "title": "اليمن: القوات الحكومية تعلن تحييد 509 حوثيين وتدمير 176 آلية، مساء الأحد",
+  "summary": "أعلنت القوات الحكومية تنفيذ 1023 عملية استهداف أسفرت عن تحييد 509 من عناصر المليشيا وتدمير وإعطاب 176 معدة قتالية، حسب الجيش اليمني.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12ZF93WU02ZUIzUU5VaDNiWlMtZWo4U1BTTEdsXy1hRG4tYUZEaURCRWo1bzc4VTl3R0dQVEdaM0hYa0ZWOW04?oc=5",
+  "id": "2026-12-27-yemen-vtl3r0dqvedam0hya0zwow04"
+ },
+ {
   "ts": "2026-12-27T16:25:00+03:00",
   "region": "ksa",
   "type": "official",
@@ -1401,17 +1412,6 @@
   "summary": "نقلاً عن العربية.",
   "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxOZEZwQVRRa0tfdF9jeEhVWk9kZ1FobWdoOHJwNzF5cHFmdmppbVBNZnN2VzJkMUlCYVV1UGhXNDVRZTBNWXAyS2tTNUZ1ejdldXZfRDZzVEVyYTdfYi1yZUFhVXpvdENTMmdibVJTRnRTRnRpV2xpeWRKQWp4UkZpVnhSdlQxUVJCSFNibi1aSjNYTXE0QXZtV1hoSHVwcmppYTVpNDJjeERBTnBQX1RHd2hzQno0Nk1jN1FDbUUwblJ6cDVjMXNOajlPX0dtV1ZQNXZDLWNZWVRRekg4OTJjSlVpWTktYUNCa1pHdXBvbjVIblBWN1V4TnhXcnVYVVhWNFhEcjhQdi10dFRVLVR0WjFWWVAtRmJKUEpvd2ZTdHdtejZENGhuVVNYMWFpOEUxTDBaN2ZEdktQQVRPaVVzNUI5aWxScG4wdlVYMVJNemQ2aVRLd1QzSFBhRG9NQXJwbUZTdXRJX0lsZHFkTWttenptd2RHemhtb3puVUptRDVJVDlvMUlNNlF0NnR2aDF3bERPQkw5TUd2bGpMTVdEOGZRLS1lWVBVYy1GNFFucjZNQVIxVU1BSm5ncUhBNXlZVU9xRmd4S2E3UXU2TUpfY29NZnRxaWh5QmliYjEtQ2RpZENOVmFPNVIteHBVOEU1aXNRTHFUZV82ajJnRFRLclVZV2VCR1B1RHp3VWVWYVNNUmfSAZgEQVVfeXFMTXJmbVJOU3JWaXBDVlVydUJEUEJhRUg5bjI0U2k5VDJ5RVBNamx1ODBOeHN3eGJDOHVXOWRFZEwzLTBNTDFNdUVOMG5NbE9FXzBiRlNodXh4SzVTUDI3bEZaREdnOUowZDcydkNoRmE1U1BUNlgwSFpuY3A1cUxOaVdXcDVPdTFUUk0yM1lNdjFVSVgxb3hZN3lHN3pzekJGUU1BT3dlcGVhbWR5NmFfMjhSczNFdTJXS0d2UFUzY3N0blpJZHRhYmtLRkkzdDdWMHJQT0pibDE1aUVHSFAyb2lVUzNabzlBWlpQXzR4amozRmhrM2pKenJUcEdaX05Oelk5b0xWS2dxaUxoVmxMMW84MVdaaWEwbUtqNnhnQndobVJRMUhXTWRHdk5NM0RHdDRFVEZnS1hmSGdPS1NlbjBMLVlPYkJTRnlwVzRVUFdfX2xlX1NJNXRpUjYxOURRTUpZS0ZYVXlXc1dRa193b1BCYWlLUWttMEFKSWlhR0I5aW5ITU5EdkxzR1hQVFZGQlFWZF85cHNTS1VkRGx1NUl3Sk1hTFZVUGpNM2tEV1lMMWpQeEhsRVhZTW1nQ3dsZE8yTUNkbEJIN3l5TWxpaGh6eGc4czNNSTMwV0lHblV5TXdPZkxrSzkzQzRxLUJkcHpsbjlHTWV6Z0tNbFlGczFsX21lNkp0enBhMlp0QmtMSWtDVWhnLU8?oc=5",
   "id": "2026-12-06-ksa-0enbhmlp0qmtmswtdvwhnlu8"
- },
- {
-  "ts": "2026-12-06T18:22:00+03:00",
-  "region": "yemen",
-  "type": "report",
-  "kind": "other",
-  "source": "الجيش اليمني عبر وكالة الأناضول",
-  "title": "اليمن: استهداف 17 موقعاً للحوثيين، مساء الأحد",
-  "summary": "أعلن الجيش اليمني تنفيذ ضربات طالت 17 موقعاً للحوثيين باستخدام الصواريخ والطائرات المسيّرة، حسب الجيش اليمني.",
-  "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxPcTU3QWQ3SnlhSHVLcjE3Si1rbVVhTmdBOHBIM1dyTGxvSDU0SG5Ed1BuWEh0ZXdtZlN2a1pVdHVWZFBTMkZzN2Q0Z2VGZTByUkJEX0d6bnhaYzhRRHNjcWk2YUN3Sm5IVWJCVXZoeDdaNzVQakZVZXNMQk1PNjNSbXc4Z0Nza0pjTFFid3pDcnJVXzc4N3p2c19fT0RuUHBTZjMtLTZJTkw1eXhSUTFWemlCU0I1bjVNc3l6elM4YmI3LWJLTmJRMy1ncVl0MWNBWnhVTmM3b0pRT3dZSVkzS3dsNFZyZkNQbEVsYWJqRExOdmh0Tk5EbTJ6djZiT19EdDI1YXZudkEyZmMxX1hHakVJVlltWVJldHNKQkRCUnFlR2x6NmJic1RoSTJoNHNOejd2MVBVR0VaWC04RlJHZWQ1c0gteW4tU1FwVndFWTBETkNqM3RialJkaUpBUXFObUZ5a0xTemRfZFhvdXA4V1dSZlVwZlVwbnAzODhfWmRSeUs4YW5NdklJdUI1MnZ1SjdpdUFLVFN1djd4aGFOT0pTMzZqb0ZOV2I0STVnWjJOcDVNRmtTRlFSelctbk0xTmFmZ2c2ZHNsN0hIOHZkUHBMOFlUdjgwNDk0dUg4SnlMMlpfdmFZYldYS0ZETFR6LUJLeFZCSk5jdGFlUjMxNXJ3TFkyV3dQY21ZUW5fSTZrVGxEN3h5TEw5ank4a0tWSVhMckRyTURIbWFrZ3U0eUxPRTVXb25OMEVNQjhvTjZQTnI3YXhpSg?oc=5",
-  "id": "2026-12-06-yemen-5omevnqjhvtjzqtni3yxhpsg"
  },
  {
   "ts": "2026-12-06T10:07:00+03:00",
