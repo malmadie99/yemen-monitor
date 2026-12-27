@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-27T18:15+03:00",
+  "houthiAsOf": "2026-12-27T18:24+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -74,7 +74,7 @@
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12ZF93WU02ZUIzUU5VaDNiWlMtZWo4U1BTTEdsXy1hRG4tYUZEaURCRWo1bzc4VTl3R0dQVEdaM0hYa0ZWOW04?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZN2gzaTRiQWlkcG1CY3dpT1VxVmRPckFnU0h2RGg5SjJILV9JeWFrLURBUVE2ckhMTFdPa3RESXM4S0FhTDRZ?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -141,8 +141,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12ZF93WU02ZUIzUU5VaDNiWlMtZWo4U1BTTEdsXy1hRG4tYUZEaURCRWo1bzc4VTl3R0dQVEdaM0hYa0ZWOW04?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-27T18:25:29+03:00",
-  "note": "إضافة حصيلة العمليات العسكرية للقوات الحكومية اليمنية وتحديث التقرير اليومي.",
-  "added": 1
+  "lastRun": "2026-12-27T18:30:57+03:00",
+  "note": "ما فيه تطورات مهمة جديدة.",
+  "added": 0
  }
 }
