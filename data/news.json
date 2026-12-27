@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-27T09:52:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "متحدث التحالف عبر صحيفة سبق",
+  "title": "غرب المملكة: اعتراض وتدمير مسيّرتين، صباح الأحد",
+  "summary": "أعلن التحالف العربي عن اعتراض وتدمير طائرتين مسيّرتين أطلقتهما الجماعة الحوثية باتجاه المنطقة الغربية للمملكة.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hSlAzS0R6U0JGZmVhaVFLY2ZXamhWQXNpNTNBeGNpb3V4TWpsSTM4ZnNPWGZDWG4yN2hQdXI1WEttaldwemhR?oc=5",
+  "missiles": 0,
+  "drones": 2,
+  "id": "2026-12-27-int-wg4yn2hqdxi1wettaldwemhr"
+ },
+ {
   "ts": "2026-12-26T17:48:00+03:00",
   "region": "east",
   "type": "official",
