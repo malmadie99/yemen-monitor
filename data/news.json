@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-28T01:43:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "التحالف العربي عبر صحيفة عكاظ",
+  "title": "غرب المملكة والرياض: اعتراض وتدمير 3 مسيّرات، فجر الاثنين",
+  "summary": "أعلن التحالف اعتراض وتدمير ثلاث طائرات مسيّرة أُطلقت باتجاه المنطقة الغربية والعاصمة الرياض.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jTzdka3ZLakhvWlhySkY3akFYaE5jZWFYaFJ6X09hWG9yX1BycThZRVluMkZWTGhKX3RtMy1NN3E3cUpvMWhhWEZSNmRVbFZxNGfSAVRBVV95cUxNV1JOU0N2VUpaMjNjZlVpeGFqMTYyMkN3Z3R3bmdSLThfYjFpVzY2dW5lVG8wNkQ5eERqQWVRd2VSR3RjRmRiYm1qVFB0RGd5WUJsLXE?oc=5",
+  "missiles": 0,
+  "drones": 3,
+  "id": "2026-12-28-int-jrmriym1qvfb0rgd5wujslxe"
+ },
+ {
   "ts": "2026-12-27T18:15:00+03:00",
   "region": "yemen",
   "type": "report",
