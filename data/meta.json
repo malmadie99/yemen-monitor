@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-27T18:46+03:00",
+  "houthiAsOf": "2026-12-28T19:48+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -70,11 +70,12 @@
    "2026-12-24": 546,
    "2026-12-25": 987,
    "2026-12-26": 615,
-   "2026-12-27": 509
+   "2026-12-27": 509,
+   "2026-12-28": 872
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPN0d4ZTRTNTdPaVZ4R3hoUWVBYWlWN2hqXzZmS01GQ0Y1S0tvVGJMVVliWDlPUlMtU2VsM2RLUnJoRFRnMXR0eVVSUno4S1ctSHVVMWtLRWtEdThWaXdoX1JVQ0RpU016VjdkQXkwSHNmNGdTaXpHWklBeGM3eFFXbDNfSV9qZUlZSUV2Q25RYXlhZU9lc184TDAxNjFBSTFYOVlPb0ZvQ0I0NlhBYktoVW11cXZVeXlfZU0xcFJZUENVNEJjb1BBTi1zZ2haaUx6YloyV3NiWG5Wai01dTdGUlRGZ2dlYlVDcHdXRnByRnpNVV91ZEduMWN2UGtKVDh6Y0x5RkN3NjhUS0pyZ1dsTDRjTG15Q1pkeU5LbW51UFlOTnBTdkx4XzhrWXRaSG9ucllXX0tZczZlbGc5NjRSRWJtN0dQaE1GZ2xPREhlMzJuOUFkVHdVcy1uTkJIY2s1YkliMzE2bGhNS0NZYVdoNWpjQXdXTVBNeS15MFY0U051T1pIdGVLYTJRdUNTMHlnWWlNSDhWR04wbDFrLTIyNkxmSGI4TnN3QUNtM05JWnlkS2QxVm16NkJmT2lXM2dxYTAza1Z4Q2p5dHZERTZ3a3NFcDdQZ2tSRGM2RzFqak5ZMkNGX21aVGljNXlnbzVtZ1N2dG55ZTNZeGFURlNmVGhiYl83SWJ3Z1V4VlJRU2pabzU2Q0oxaTRBLWJvNWtHQmJpVEFkdw?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zYU9ZQkJsbUtnbkRJZGxkS1dyMVpMOVVVLUVZUGdWeXF2UHBla0lWVVBqcS12R05Xczl1elBibW5YN2d5U2c?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -141,8 +142,8 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPN0d4ZTRTNTdPaVZ4R3hoUWVBYWlWN2hqXzZmS01GQ0Y1S0tvVGJMVVliWDlPUlMtU2VsM2RLUnJoRFRnMXR0eVVSUno4S1ctSHVVMWtLRWtEdThWaXdoX1JVQ0RpU016VjdkQXkwSHNmNGdTaXpHWklBeGM3eFFXbDNfSV9qZUlZSUV2Q25RYXlhZU9lc184TDAxNjFBSTFYOVlPb0ZvQ0I0NlhBYktoVW11cXZVeXlfZU0xcFJZUENVNEJjb1BBTi1zZ2haaUx6YloyV3NiWG5Wai01dTdGUlRGZ2dlYlVDcHdXRnByRnpNVV91ZEduMWN2UGtKVDh6Y0x5RkN3NjhUS0pyZ1dsTDRjTG15Q1pkeU5LbW51UFlOTnBTdkx4XzhrWXRaSG9ucllXX0tZczZlbGc5NjRSRWJtN0dQaE1GZ2xPREhlMzJuOUFkVHdVcy1uTkJIY2s1YkliMzE2bGhNS0NZYVdoNWpjQXdXTVBNeS15MFY0U051T1pIdGVLYTJRdUNTMHlnWWlNSDhWR04wbDFrLTIyNkxmSGI4TnN3QUNtM05JWnlkS2QxVm16NkJmT2lXM2dxYTAza1Z4Q2p5dHZERTZ3a3NFcDdQZ2tSRGM2RzFqak5ZMkNGX21aVGljNXlnbzVtZ1N2dG55ZTNZeGFURlNmVGhiYl83SWJ3Z1V4VlJRU2pabzU2Q0oxaTRBLWJvNWtHQmJpVEFkdw?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-28T19:24:41+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-28T19:50:13+03:00",
+  "note": "تم إدراج تقرير العمليات العسكرية للجيش اليمني مساء الاثنين.",
+  "added": 1
  }
 }
