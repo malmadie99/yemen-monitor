@@ -92,23 +92,82 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
 .viz details{font-size:.82rem;color:var(--muted)}
 .viz table{width:100%;border-collapse:collapse;margin-top:6px;font-variant-numeric:tabular-nums}
 .viz th,.viz td{text-align:start;padding:3px 6px;border-bottom:1px solid var(--line)}
+/* v2.3.0 layout */
+body{font-size:16px}
+.wrap{gap:16px;padding-block:14px 40px}
+.top{display:flex;flex-direction:column;gap:10px}
+h1{font-size:1.35rem}
+.status{border-radius:999px;padding:6px 12px;font-size:.84rem;align-self:flex-start;gap:4px 10px}
+.status .dot{margin:0}
+.cadence{color:var(--muted)}
+.note{margin:-8px 0 0;font-size:.85rem;color:var(--muted)}
+.note:empty{display:none}
+.latest{background:var(--accent);color:var(--bg);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.latest h2{font-family:var(--f-display);font-size:1.08rem;font-weight:600;margin:0;line-height:1.5}
+.latest .count{color:inherit;opacity:.92;margin:0}
+.latest-k{display:flex;gap:10px;align-items:center;font-size:.82rem;opacity:.95}
+.latest .t-int{background:var(--bg);color:var(--accent)}
+.kpis{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:620px){.kpis{grid-template-columns:1fr 1fr}.kpis .kpi:first-child{grid-column:1/-1}}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.kpi-row{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline}
+.kpi .num{font-family:var(--f-display);font-size:1.75rem;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;margin-inline-end:6px}
+.kpi.cas .num{color:var(--fg)}
+.kpi .lbl{font-size:.9rem}
+.kpi .cap{font-size:.8rem;color:var(--muted);margin:0}
+.kpi details summary,.viz details summary{cursor:pointer;font-size:.8rem;color:var(--accent);padding:4px 0;min-height:32px;display:flex;align-items:center}
+.kpi details .cap{margin-top:4px}
+.kpi .cap a{color:var(--accent)}
+.news{display:flex;flex-direction:column;gap:10px}
+.news-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.news-head h2{font-family:var(--f-display);font-size:1.1rem;font-weight:600;margin:0}
+.legend{gap:6px}
+.filters{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.chip{min-height:38px;padding:6px 16px;white-space:nowrap}
+.item{border-radius:12px;padding:12px 14px;gap:6px}
+.item h3{font-size:1.02rem;line-height:1.55}
+.item .count{display:inline-block;align-self:flex-start;background:var(--accent-soft);border-radius:6px;padding:1px 8px}
+.item a{padding:4px 0;min-height:32px;display:inline-flex;align-items:center}
+.day{position:relative;padding-inline-start:2px;font-weight:600}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <h1>رصد اليمن والمملكة</h1>
-    <p class="sub">أخبار الحرب في اليمن والهجمات على السعودية، من مصادر رسمية ووكالات معروفة بدقتها.</p>
+  <header class="top">
+    <div>
+      <h1>رصد اليمن والمملكة</h1>
+      <p class="sub">الهجمات على السعودية والحرب في اليمن، من مصادر رسمية ووكالات موثوقة.</p>
+    </div>
+    <div class="status" id="status"><span class="dot"></span><span>آخر تحديث <b id="lastRun">…</b></span><span class="cadence" id="cadence">يفحص كل ٥ دقائق</span></div>
   </header>
+  <p class="note" id="note"></p>
 
-  <div class="status" id="status"><span><span class="dot"></span>آخر تحديث: <b id="lastRun">…</b></span><span id="cadence">يفحص المصادر كل ٥ دقائق</span><span class="note" id="note"></span></div>
+  <section class="latest" id="latest" hidden aria-labelledby="latest-h">
+    <div class="latest-k"><span class="tag t-int">آخر اعتراض</span><span id="latest-when"></span></div>
+    <h2 id="latest-h"></h2>
+    <p id="latest-count" class="count"></p>
+  </section>
 
-  <div class="tally" id="tally" hidden>
-    <div><span class="num" id="t-m">0</span><span class="lbl">صاروخ اعتُرض</span></div>
-    <div><span class="num" id="t-d">0</span><span class="lbl">مسيّرة اعتُرضت</span></div>
-    <div class="cap">المجموع من ١ أكتوبر ٢٠٢٦، حسب بيانات الاعتراض المعلنة والمسجلة في الصفحة</div>
-  </div>
+  <section class="kpis" aria-label="الأرقام الرئيسية">
+    <div class="kpi" id="tally" hidden>
+      <div class="kpi-row"><div><span class="num" id="t-m">0</span><span class="lbl">صاروخ اعتُرض</span></div>
+      <div><span class="num" id="t-d">0</span><span class="lbl">مسيّرة اعتُرضت</span></div></div>
+      <p class="cap">من ١ أكتوبر ٢٠٢٦، من بيانات الاعتراض الرسمية المسجلة هنا</p>
+    </div>
+    <div class="kpi cas" id="cas" hidden>
+      <div class="kpi-row"><div><span class="num" id="c-kd">0</span><span class="lbl">وفاة في المملكة</span></div>
+      <div><span class="num" id="c-ki">0</span><span class="lbl">إصابة</span></div></div>
+      <details><summary>كيف نحسبها</summary><p class="cap" id="c-kcap"></p></details>
+    </div>
+    <div class="kpi cas" id="cas2" hidden>
+      <div class="kpi-row"><div><span class="num" id="c-h">0</span><span class="lbl" id="c-hlbl">حوثي محيَّد</span></div>
+      <div><span class="num" id="c-v">0</span><span class="lbl">آلية مدمّرة أو معطوبة</span></div></div>
+      <p class="cap"><span id="c-hdlbl"></span> <b id="c-hd"></b> · <span id="c-vdlbl"></span> <b id="c-vd"></b></p>
+      <details><summary>كيف نحسبها</summary><p class="cap" id="c-hcap"></p><p class="cap" id="c-vcap"></p></details>
+    </div>
+  </section>
 
   <section class="viz" id="viz" hidden aria-labelledby="viz-title">
     <div class="viz-head">
@@ -125,35 +184,20 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     <p class="calm" style="font-size:.78rem">من بيانات الاعتراض الرسمية المسجلة في الصفحة (التحالف ووزارة الدفاع). اليومي = آخر 30 يوم.</p>
   </section>
 
-  <div class="tally cas" id="cas" hidden>
-    <div><span class="num" id="c-kd">0</span><span class="lbl">وفاة في المملكة</span></div>
-    <div><span class="num sm" id="c-ki">0</span><span class="lbl">إصابة</span></div>
-    <div class="cap" id="c-kcap"></div>
-    <div class="sep"></div>
-    <div><span class="num" id="c-hd">0</span><span class="lbl" id="c-hdlbl">حوثي محيَّد اليوم</span></div>
-    <div><span class="num" id="c-h">0</span><span class="lbl" id="c-hlbl">المجموع</span></div>
-    <div class="cap" id="c-hcap"></div>
-    <div class="sep"></div>
-    <div><span class="num" id="c-vd">0</span><span class="lbl" id="c-vdlbl">آلية حوثية اليوم</span></div>
-    <div><span class="num" id="c-v">0</span><span class="lbl">آلية حوثية مدمّرة أو معطوبة من بدء فجر اليمن</span></div>
-    <div class="cap" id="c-vcap"></div>
-  </div>
-
-  <div class="legend">
-    <span class="tag t-official">رسمي</span> بيان جهة سعودية أو التحالف
-    <span class="tag t-report">تقرير</span> وكالة أنباء موثوقة
-    <span class="tag t-claim">ادعاء</span> رواية الحوثي، غير مؤكدة
-  </div>
-
-  <div class="chips" role="group" aria-label="تصفية">
-    <button class="chip" data-f="int" aria-pressed="true">الاعتراضات</button>
-    <button class="chip" data-f="all">الكل</button>
-    <button class="chip" data-f="ksa">السعودية</button>
-    <button class="chip" data-f="east">الشرقية</button>
-    <button class="chip" data-f="yemen">داخل اليمن</button>
-  </div>
-
-  <div id="feed"><div class="empty">جاري تحميل الأخبار…</div></div>
+  <section class="news" aria-labelledby="news-h">
+    <div class="news-head">
+      <h2 id="news-h">الأخبار</h2>
+      <div class="legend"><span class="tag t-official">رسمي</span><span class="tag t-report">تقرير</span><span class="tag t-claim">ادعاء حوثي</span></div>
+    </div>
+    <div class="chips filters" role="group" aria-label="تصفية الأخبار">
+      <button class="chip" data-f="int" aria-pressed="true">الاعتراضات</button>
+      <button class="chip" data-f="all">الكل</button>
+      <button class="chip" data-f="ksa">السعودية</button>
+      <button class="chip" data-f="east">الشرقية</button>
+      <button class="chip" data-f="yemen">داخل اليمن</button>
+    </div>
+    <div id="feed"><div class="empty">جاري تحميل الأخبار…</div></div>
+  </section>
 
   <section class="refs">
     <h2>للمتابعة اللحظية على X</h2>
@@ -166,7 +210,7 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
       <li><a href="https://x.com/AlArabiya_Brk" target="_blank" rel="noopener noreferrer">العربية عاجل @AlArabiya_Brk</a></li>
     </ul>
   </section>
-  <p class="calm" dir="ltr" style="text-align:center">v2.2.0 · 2026-12-30</p>
+  <p class="calm" dir="ltr" style="text-align:center">v2.3.0 · 2026-12-30</p>
 </div>
 
 <script>
@@ -178,9 +222,12 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
   var fmtDay=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{weekday:"long",day:"numeric",month:"long",timeZone:"Asia/Riyadh"});
   var fmtTime=new Intl.DateTimeFormat("ar-SA-u-nu-latn",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"});
   var fmtFull=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Asia/Riyadh"});
+  function arCount(n,one,two,few,many){n=+n||0;if(n===1)return one;if(n===2)return two;if(n>=3&&n<=10)return n+" "+few;return n+" "+many;}
+  function missilesTxt(n){return arCount(n,"صاروخ","صاروخين","صواريخ","صاروخًا");}
+  function dronesTxt(n){return arCount(n,"مسيّرة","مسيّرتين","مسيّرات","مسيّرة");}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
-  function setPressed(){document.querySelectorAll(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===filter?"true":"false");});}
-  document.querySelectorAll(".chip").forEach(function(b){b.addEventListener("click",function(){filter=b.dataset.f;page=0;try{localStorage.setItem("f",filter)}catch(e){}setPressed();render();});});
+  function setPressed(){document.querySelectorAll(".filters .chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===filter?"true":"false");});}
+  document.querySelectorAll(".filters .chip").forEach(function(b){b.addEventListener("click",function(){filter=b.dataset.f;page=0;try{localStorage.setItem("f",filter)}catch(e){}setPressed();render();});});
   setPressed();
 
   function render(){
@@ -188,6 +235,13 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     items.forEach(function(x){if(x.kind==="intercept"&&new Date(x.ts).getTime()>=cut){tm+=+x.missiles||0;td+=+x.drones||0;}});
     document.getElementById("t-m").textContent=tm;document.getElementById("t-d").textContent=td;
     document.getElementById("tally").hidden=!items.length;
+    var li0=null; items.forEach(function(x){if(x.kind==="intercept"&&(!li0||(x.ts||"")>(li0.ts||"")))li0=x;});
+    if(li0){var ld=new Date(li0.ts), mins=Math.round((Date.now()-ld.getTime())/60000), ago=mins<60?"قبل "+Math.max(mins,1)+" دقيقة":mins<1440?"قبل "+Math.round(mins/60)+" ساعة":"قبل "+Math.round(mins/1440)+" يوم";
+      document.getElementById("latest-when").textContent=(isNaN(ld)?"":fmtFull.format(ld)+" · "+ago);
+      document.getElementById("latest-h").textContent=li0.title||"";
+      var lc=[];if(li0.missiles)lc.push(missilesTxt(li0.missiles));if(li0.drones)lc.push(dronesTxt(li0.drones));
+      document.getElementById("latest-count").textContent=(lc.length?"اعتُرض "+lc.join(" و"):"")+(li0.source?" · "+li0.source:"");
+      document.getElementById("latest").hidden=false;}
     var list=items.filter(function(x){return filter==="all"||(filter==="int"&&x.kind==="intercept")||x.region===filter||(filter==="ksa"&&x.region==="east");});
     var total=list.length, pages=Math.max(1,Math.ceil(total/PER)); if(page>=pages)page=pages-1; list=list.slice(page*PER,page*PER+PER);
     feed.textContent="";
@@ -203,14 +257,14 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
       if(!isNaN(d)) m.appendChild(el("span",null,fmtTime.format(d)));
       li.appendChild(m);
       li.appendChild(el("h3",null,x.title||""));
-      if(x.kind==="intercept"&&(x.missiles||x.drones)){var c=[];if(x.missiles)c.push(x.missiles+" صاروخ");if(x.drones)c.push(x.drones+" مسيّرة");li.appendChild(el("div","count","تم اعتراض: "+c.join(" و ")));}
+      if(x.kind==="intercept"&&(x.missiles||x.drones)){var c=[];if(x.missiles)c.push(missilesTxt(x.missiles));if(x.drones)c.push(dronesTxt(x.drones));li.appendChild(el("div","count","اعتُرض: "+c.join(" و")));}
       if(x.summary) li.appendChild(el("p",null,x.summary));
       if(x.url&&/^https:\/\//.test(x.url)){var a=el("a",null,"المصدر ←");a.href=x.url;a.target="_blank";a.rel="noopener noreferrer";li.appendChild(a);}
       ul.appendChild(li);
     });
     if(pages>1){
       var pg=el("nav","pager");pg.setAttribute("aria-label","الصفحات");
-      var go=function(d){page+=d;render();document.querySelector(".chips").scrollIntoView({block:"start"});};
+      var go=function(d){page+=d;render();document.getElementById("news-h").scrollIntoView({block:"start"});};
       var pv=el("button","pbtn","السابق");pv.type="button";pv.disabled=page===0;pv.addEventListener("click",function(){go(-1);});
       var nx=el("button","pbtn","التالي");nx.type="button";nx.disabled=page>=pages-1;nx.addEventListener("click",function(){go(1);});
       pg.appendChild(pv);pg.appendChild(el("span","pinfo","صفحة "+(page+1)+" من "+pages));pg.appendChild(nx);feed.appendChild(pg);
@@ -293,18 +347,18 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     var today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Riyadh"}).format(new Date());
     var days=v.houthiDays||{}, keys=Object.keys(days), sum=0; keys.forEach(function(k){sum+=+days[k]||0;});
     var hasToday=days[today]!=null;
-    document.getElementById("c-hd").textContent=hasToday?days[today]:"—";
-    document.getElementById("c-hdlbl").textContent=hasToday?"محيَّد اليوم":"اليوم: لم يتم اعلان الرقم لحتى الان";
+    document.getElementById("c-hd").textContent=hasToday?days[today]+" محيَّد":"";
+    document.getElementById("c-hdlbl").textContent=hasToday?"اليوم:":"اليوم: لم يُعلن رقم المحيَّدين بعد";
     document.getElementById("c-h").textContent=v.houthiTotalOfficial!=null?v.houthiTotalOfficial:(keys.length?sum:"—");
-    document.getElementById("c-hlbl").textContent=v.houthiTotalOfficial!=null?"محيَّد من بدء فجر اليمن (حصيلة رسمية)":"محيَّد من بدء فجر اليمن";
+    document.getElementById("c-hlbl").textContent="حوثي محيَّد منذ بدء فجر اليمن";
     cap("c-hcap",v.houthiNote,v.houthiUrl,v.houthiAsOf);
     var vd=v.vehicleDays||{}, vk=Object.keys(vd), vs=0; vk.forEach(function(k){vs+=+vd[k]||0;});
     var vToday=vd[today]!=null;
-    document.getElementById("c-vd").textContent=vToday?vd[today]:"—";
-    document.getElementById("c-vdlbl").textContent=vToday?"آلية حوثية اليوم":"آليات اليوم: لم يتم اعلان الرقم لحتى الان";
+    document.getElementById("c-vd").textContent=vToday?vd[today]+" آلية":"";
+    document.getElementById("c-vdlbl").textContent=vToday?"آليات اليوم:":"والآليات لم تُعلن بعد";
     document.getElementById("c-v").textContent=vk.length?vs:"—";
     cap("c-vcap",v.vehicleNote,v.vehicleUrl,v.vehicleAsOf);
-    document.getElementById("cas").hidden=false;
+    document.getElementById("cas").hidden=false;document.getElementById("cas2").hidden=false;
   }
 
   // raw.githubusercontent يتحدث خلال دقايق، بينما نشر GitHub Pages يتأخر (وأحياناً يتراكم) مع كثرة التحديثات
