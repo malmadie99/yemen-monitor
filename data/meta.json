@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-29T17:09+03:00",
+  "houthiAsOf": "2026-12-29T18:05+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -76,7 +76,7 @@
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب متحدث القوات المسلحة اليمنية (رقم من طرف واحد). المجموع = حصائله اليومية (24 ساعة) المعلنة من 10 إلى 24 أكتوبر؛ أيام العملية الأولى و22 أكتوبر ما لقيت لها أرقام رسمية، فالمجموع الفعلي أعلى.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4Y2pKRjNGREw2bjR4V3ZycEk0QzhHSVoyYjd5cHphSS10UlRPUmJVOFZ6RDlacXlEZlk5dE1FMFh2c0ptNktaeXd4YVVzc1NBTjVvT3FR0gFUQVVfeXFMT3h6SWFsQmV6Y3VZeVlaT0pQdC1udGhkR0FkZHZTSk40OGc2aUJkbFpwXzYyMWRveFdqLTlkc2NJSHh4RWtZNXB6SWo5ZmwwT3dKWHFX?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPMkl0T2VxeFFaZ2NFa2NSS1Y4bmdtbFhadlZKalhXNmsyY3N1ZGxwM3RqV3pRXzJkTlJfbmlfMDNuSDhqaTVCS2piWklHR1hGV1dHVWVJX1NyZUJjZGNLY09IUTBWQkR2UWF6UzhBUHVxN2UtWDZiTHFsdGRkVlNFeFFxRFh6VmZITUtpX2M0TTA3TXB5Q1BkNWRmMGpUM243SkFNTE9KWVVQYVhwTGJITDN6R1FJamFuRnVhWklhSXJsY0ZlRWE4bGpOOG9rOXBrM2g1amxBckh1Z0pGd3NMZmxKVVlqTDNDbVFhazZfNUIyMG5FWmhWbUdvY0t2UEY1REttYjM4RTJHc0NFMkV5TXdhYnJ0amhIelkyREtKWVJONm9VS0RIaFE3bzMtWXJoOHpLQ2ZIcDdzQ2hqamRwUXpEeUJqUTN6S3FkZkhZYjJieWNNLWt6dHVDMW1EX3NTU2RSdkJudGtwUFljZFdicVZQUmN4U2F1VEYtSGV2ZjFPM0kzS0lpa3FKeXRZSFF0azNrNGhjeHQxbjV0TDVSaW9BS3diQ3gwem9uZk1DbUpiVzVQeVYtRVRUS3N6N3hJWHh3S2JuX1NIQQ?oc=5",
   "ksaAsOf": "2026-10-18T18:33:00+03:00",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -143,7 +143,7 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPN0d4ZTRTNTdPaVZ4R3hoUWVBYWlWN2hqXzZmS01GQ0Y1S0tvVGJMVVliWDlPUlMtU2VsM2RLUnJoRFRnMXR0eVVSUno4S1ctSHVVMWtLRWtEdThWaXdoX1JVQ0RpU016VjdkQXkwSHNmNGdTaXpHWklBeGM3eFFXbDNfSV9qZUlZSUV2Q25RYXlhZU9lc184TDAxNjFBSTFYOVlPb0ZvQ0I0NlhBYktoVW11cXZVeXlfZU0xcFJZUENVNEJjb1BBTi1zZ2haaUx6YloyV3NiWG5Wai01dTdGUlRGZ2dlYlVDcHdXRnByRnpNVV91ZEduMWN2UGtKVDh6Y0x5RkN3NjhUS0pyZ1dsTDRjTG15Q1pkeU5LbW51UFlOTnBTdkx4XzhrWXRaSG9ucllXX0tZczZlbGc5NjRSRWJtN0dQaE1GZ2xPREhlMzJuOUFkVHdVcy1uTkJIY2s1YkliMzE2bGhNS0NZYVdoNWpjQXdXTVBNeS15MFY0U051T1pIdGVLYTJRdUNTMHlnWWlNSDhWR04wbDFrLTIyNkxmSGI4TnN3QUNtM05JWnlkS2QxVm16NkJmT2lXM2dxYTAza1Z4Q2p5dHZERTZ3a3NFcDdQZ2tSRGM2RzFqak5ZMkNGX21aVGljNXlnbzVtZ1N2dG55ZTNZeGFURlNmVGhiYl83SWJ3Z1V4VlJRU2pabzU2Q0oxaTRBLWJvNWtHQmJpVEFkdw?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-29T17:46:45+03:00",
+  "lastRun": "2026-12-29T18:06:58+03:00",
   "note": "ما فيه تطورات مهمة جديدة.",
   "added": 0
  }
