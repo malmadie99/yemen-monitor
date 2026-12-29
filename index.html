@@ -74,6 +74,24 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
 .pbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .pinfo{font-size:.85rem;color:var(--muted)}
 .count{font-size:.85rem;color:var(--accent);font-weight:500}
+.viz{--s-m:#257de0;--s-d:#f47230;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;position:relative}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .viz{--s-m:#338ced;--s-d:#e76624}}
+:root[data-theme="dark"] .viz{--s-m:#338ced;--s-d:#e76624}
+.viz-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.viz h2{font-family:var(--f-display);font-size:1rem;font-weight:600;margin:0}
+.viz .chips .chip{font-size:.8rem;padding:3px 12px}
+.viz-legend{display:flex;gap:14px;font-size:.8rem;color:var(--muted)}
+.viz-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.viz svg{width:100%;height:auto;display:block;direction:ltr;touch-action:manipulation}
+.viz svg text{font-family:var(--f-body);font-size:11px;fill:var(--muted)}
+.viz .grid{stroke:var(--line);stroke-width:1}
+.viz .hit{fill:transparent;cursor:pointer}
+.viz .hit.on{fill:var(--accent-soft);opacity:.6}
+.viz-tip{font-size:.82rem;min-height:1.4em;color:var(--fg);font-variant-numeric:tabular-nums}
+.viz-tip b{font-weight:600}
+.viz details{font-size:.82rem;color:var(--muted)}
+.viz table{width:100%;border-collapse:collapse;margin-top:6px;font-variant-numeric:tabular-nums}
+.viz th,.viz td{text-align:start;padding:3px 6px;border-bottom:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -91,6 +109,21 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     <div><span class="num" id="t-d">0</span><span class="lbl">مسيّرة اعتُرضت</span></div>
     <div class="cap">المجموع من ١ أكتوبر ٢٠٢٦، حسب بيانات الاعتراض المعلنة والمسجلة في الصفحة</div>
   </div>
+
+  <section class="viz" id="viz" hidden aria-labelledby="viz-title">
+    <div class="viz-head">
+      <h2 id="viz-title">الصواريخ والمسيّرات المعترضة</h2>
+      <div class="chips" role="group" aria-label="مدة الرسم">
+        <button class="chip" data-v="day" aria-pressed="true">يومي</button>
+        <button class="chip" data-v="month" aria-pressed="false">شهري</button>
+      </div>
+    </div>
+    <div class="viz-legend"><span><i style="background:var(--s-m)"></i>صواريخ</span><span><i style="background:var(--s-d)"></i>مسيّرات</span></div>
+    <div id="viz-chart"></div>
+    <div class="viz-tip" id="viz-tip" aria-live="polite">المس أي عمود عشان تشوف الأرقام.</div>
+    <details><summary>عرض الأرقام كجدول</summary><div id="viz-table"></div></details>
+    <p class="calm" style="font-size:.78rem">من بيانات الاعتراض الرسمية المسجلة في الصفحة (التحالف ووزارة الدفاع). اليومي = آخر 30 يوم.</p>
+  </section>
 
   <div class="tally cas" id="cas" hidden>
     <div><span class="num" id="c-kd">0</span><span class="lbl">وفاة في المملكة</span></div>
@@ -133,7 +166,7 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
       <li><a href="https://x.com/AlArabiya_Brk" target="_blank" rel="noopener noreferrer">العربية عاجل @AlArabiya_Brk</a></li>
     </ul>
   </section>
-  <p class="calm" dir="ltr" style="text-align:center">v2.1.0 · 2026-12-30</p>
+  <p class="calm" dir="ltr" style="text-align:center">v2.2.0 · 2026-12-30</p>
 </div>
 
 <script>
@@ -184,6 +217,63 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     }
   }
 
+  var vizMode="day";
+  try{var vm=localStorage.getItem("vm"); if(vm==="month"||vm==="day") vizMode=vm;}catch(e){}
+  document.querySelectorAll(".viz .chip").forEach(function(b){b.addEventListener("click",function(){vizMode=b.dataset.v;try{localStorage.setItem("vm",vizMode)}catch(e){}renderViz();});});
+  var dayKey=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Riyadh"});
+  var fmtShort=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{day:"numeric",month:"short",timeZone:"UTC"});
+  var fmtMonth=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{month:"long",year:"numeric",timeZone:"UTC"});
+  var fmtDayLong=new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"});
+  function svgEl(t,a){var e=document.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function topRound(x,y,w,h,r){r=Math.min(r,h,w/2);return "M"+x+","+(y+h)+"V"+(y+r)+"Q"+x+","+y+" "+(x+r)+","+y+"H"+(x+w-r)+"Q"+(x+w)+","+y+" "+(x+w)+","+(y+r)+"V"+(y+h)+"Z";}
+  function vizBuckets(){
+    var cut=new Date("2026-10-01T00:00:00+03:00").getTime(), byDay={}, byMonth={};
+    items.forEach(function(x){if(x.kind!=="intercept")return;var d=new Date(x.ts);if(isNaN(d)||d.getTime()<cut)return;
+      var k=dayKey.format(d), m=k.slice(0,7);
+      byDay[k]=byDay[k]||{m:0,d:0};byDay[k].m+=+x.missiles||0;byDay[k].d+=+x.drones||0;
+      byMonth[m]=byMonth[m]||{m:0,d:0};byMonth[m].m+=+x.missiles||0;byMonth[m].d+=+x.drones||0;});
+    var out=[];
+    if(vizMode==="day"){
+      var end=new Date(dayKey.format(new Date())+"T00:00:00Z");
+      for(var i=29;i>=0;i--){var dd=new Date(end.getTime()-i*864e5), k=dd.toISOString().slice(0,10), v=byDay[k]||{m:0,d:0};
+        out.push({k:k,label:fmtShort.format(dd),long:fmtDayLong.format(dd),m:v.m,d:v.d});}
+    }else{
+      var start=new Date("2026-10-01T00:00:00Z"), now=new Date(dayKey.format(new Date())+"T00:00:00Z");
+      for(var y=start.getUTCFullYear(),mo=start.getUTCMonth();y<now.getUTCFullYear()||(y===now.getUTCFullYear()&&mo<=now.getUTCMonth());mo++){if(mo>11){mo=0;y++;}
+        var md=new Date(Date.UTC(y,mo,1)), mk=md.toISOString().slice(0,7), mv=byMonth[mk]||{m:0,d:0};
+        out.push({k:mk,label:fmtMonth.format(md),long:fmtMonth.format(md),m:mv.m,d:mv.d});}
+    }
+    return out;
+  }
+  function renderViz(){
+    var box=document.getElementById("viz-chart"); if(!box) return;
+    document.querySelectorAll(".viz .chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===vizMode?"true":"false");});
+    var data=vizBuckets(), W=640, H=230, L=30, R=8, T=12, B=30, pw=W-L-R, ph=H-T-B;
+    var max=0; data.forEach(function(p){max=Math.max(max,p.m+p.d);});
+    var step=max<=5?1:max<=10?2:max<=25?5:max<=50?10:max<=100?20:Math.ceil(max/5/10)*10, top=Math.max(step,Math.ceil(max/step)*step);
+    var svg=svgEl("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":vizMode==="day"?"رسم يومي للصواريخ والمسيّرات المعترضة في آخر 30 يوم":"رسم شهري للصواريخ والمسيّرات المعترضة"});
+    for(var g=0;g<=top;g+=step){var gy=T+ph-ph*g/top;svg.appendChild(svgEl("line",{x1:L,x2:W-R,y1:gy,y2:gy,"class":"grid"}));var tl=svgEl("text",{x:L-6,y:gy+4,"text-anchor":"end"});tl.textContent=g;svg.appendChild(tl);}
+    var slot=pw/data.length, bw=Math.min(vizMode==="day"?14:48,slot*0.7), tip=document.getElementById("viz-tip"), hits=[];
+    function show(p,h){hits.forEach(function(x){x.classList.remove("on");});h.classList.add("on");tip.textContent="";var b=document.createElement("b");b.textContent=p.long+": ";tip.appendChild(b);tip.appendChild(document.createTextNode(p.m+" صاروخ و"+p.d+" مسيّرة (المجموع "+(p.m+p.d)+")"));}
+    data.forEach(function(p,i){
+      var x=L+slot*i+(slot-bw)/2, base=T+ph, hm=ph*p.m/top, hd=ph*p.d/top, gap=(hm>0&&hd>0)?2:0;
+      var h=svgEl("rect",{x:L+slot*i,y:T,width:slot,height:ph,"class":"hit",tabindex:"0"});svg.appendChild(h);hits.push(h);
+      if(hm>0) svg.appendChild(svgEl(hd>0?"rect":"path",hd>0?{x:x,y:base-hm,width:bw,height:hm,fill:"var(--s-m)"}:{d:topRound(x,base-hm,bw,hm,4),fill:"var(--s-m)"}));
+      if(hd>0) svg.appendChild(svgEl("path",{d:topRound(x,base-hm-gap-hd,bw,hd,4),fill:"var(--s-d)"}));
+      if(vizMode==="month"&&p.m+p.d>0){var vt=svgEl("text",{x:x+bw/2,y:base-hm-gap-hd-5,"text-anchor":"middle"});vt.textContent=p.m+p.d;svg.appendChild(vt);}
+      var every=vizMode==="day"?5:1;
+      if((data.length-1-i)%every===0){var lt=svgEl("text",{x:L+slot*i+slot/2,y:H-10,"text-anchor":"middle"});lt.textContent=p.label;svg.appendChild(lt);}
+      h.addEventListener("mouseenter",function(){show(p,h);});h.addEventListener("click",function(){show(p,h);});h.addEventListener("focus",function(){show(p,h);});
+    });
+    box.textContent="";box.appendChild(svg);
+    tip.textContent="المس أي عمود عشان تشوف الأرقام.";
+    var tb=document.getElementById("viz-table");tb.textContent="";var t=document.createElement("table"),hr=document.createElement("tr");
+    [vizMode==="day"?"اليوم":"الشهر","صواريخ","مسيّرات","المجموع"].forEach(function(c){var th=document.createElement("th");th.textContent=c;hr.appendChild(th);});t.appendChild(hr);
+    data.slice().reverse().forEach(function(p){if(vizMode==="day"&&!(p.m+p.d))return;var tr=document.createElement("tr");[p.long,p.m,p.d,p.m+p.d].forEach(function(c){var td=document.createElement("td");td.textContent=c;tr.appendChild(td);});t.appendChild(tr);});
+    tb.appendChild(t);
+    document.getElementById("viz").hidden=!items.length;
+  }
+
   function cap(id,txt,url,asOf){var c=document.getElementById(id);c.textContent="";var d=asOf?new Date(asOf):null;c.appendChild(document.createTextNode((txt||"")+(d&&!isNaN(d)?" — حتى "+fmtDay.format(d):"")+" "));if(url&&/^https:\/\//.test(url)){var a=el("a",null,"المصدر");a.href=url;a.target="_blank";a.rel="noopener noreferrer";c.appendChild(a);}}
 
   function renderMeta(){
@@ -232,7 +322,7 @@ section.refs h2{font-family:var(--f-display);font-size:1rem;font-weight:600;marg
     });
   }
   function load(){
-    getJSON("data/news.json").then(function(j){if(j===null)return;items=Array.isArray(j)?j:[];items.sort(function(a,b){return (b.ts||"").localeCompare(a.ts||"");});render();}).catch(function(){if(!items.length){feed.textContent="";feed.appendChild(el("div","empty","تعذّر تحميل الأخبار، بيعيد المحاولة بعد شوي."));}});
+    getJSON("data/news.json").then(function(j){if(j===null)return;items=Array.isArray(j)?j:[];items.sort(function(a,b){return (b.ts||"").localeCompare(a.ts||"");});render();renderViz();}).catch(function(){if(!items.length){feed.textContent="";feed.appendChild(el("div","empty","تعذّر تحميل الأخبار، بيعيد المحاولة بعد شوي."));}});
     getJSON("data/meta.json").then(function(j){if(j!==null)meta=j;renderMeta();}).catch(function(){});
   }
   load();
