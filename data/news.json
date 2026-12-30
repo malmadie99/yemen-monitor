@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-30T12:33:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر وكالة الأناضول",
+  "title": "المملكة: اعتراض وتدمير صاروخين ومسيّرتين، ظهر الأربعاء",
+  "summary": "أعلن تحالف دعم الشرعية تدمير صاروخين وطائرتين مسيّرتين أطلقتها المليشيات الحوثية باتجاه المملكة، مؤكداً التعامل الحازم مع مصادر التهديد.",
+  "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPcFpKb2ZaT25iWDdHekNNV0p5em9zQXhFcGJzX0s3LWhqYm9vczhNSGczdC1pM2V4ekNVNWZITHhnRXRmd0gyZUtRcGE5bEd0RnhUUlpfa2RGRWYxMkFkbV9HMzhwX29aWjZ2LS1GUmtaUVAyb09reGZXSzJ6LXhXQThJaHJuZ3hKdk1Zbl9ZRmJQc0dGZTZrd05TV3RYUndhNW5ubG9qVVdpZUx0SUZYeHRVT2k0bG4tN3ZwU3VLaExwQ21uSWVXUXl4MFQxYTByYnlsd3dQYlh0czhhWmJvZGpIa1gzbnE4SjZxOExaTVlwSHlXVnQzOWt0OEtNNkd0UUtycUszTFczLTNTV2EzRmlQRGN3NGIwX2U3X1R0VTh0NWR6R254SFJZTUU3azU1SmNiVWlDdzZJeHVjYWNTY0VmdkpMR1U5amhaT0lCbG5kRGtra256WUxrVnZkTWY4ZGZHTmFsUzFTenkyajg5aHpvbDhmTER4MWs1VGZZTlllQ3NNbnZMU01XdDgzMEFXWHpOSF9vaEoxNXVqR01yNnVJVWQ1U0dtOE05ZC1xQm51eEZkZVloUUNMZnA5Sm5Ud0VJZmszOEVCY2phb1ZjRUJ1M2VTZlJWSXlma3JVek1RbzNDSlBwdnlRTUJ3Si11cDkySktqX2ZWYVJxR1YyeUdMT3pXLWYwdUJ1QXZKSG9ZMmRXSjBVb3E4TkFicGdyQTJWWnV4U3RsNmtxaTR6d0lfX1Q0bGpDTnU1N09BcTdaNHVoR21MeHpyYVk3cEVfUE0zSGhBV28?oc=5",
+  "missiles": 2,
+  "drones": 2,
+  "id": "2026-12-30-int-mehpyyvk3cevfue0zsghbv28"
+ },
+ {
   "ts": "2026-12-30T05:28:00+03:00",
   "region": "ksa",
   "type": "official",
