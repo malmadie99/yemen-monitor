@@ -1,6 +1,6 @@
 {
  "casualties": {
-  "houthiAsOf": "2026-12-30T15:39+03:00",
+  "houthiAsOf": "2026-12-31T16:23+03:00",
   "houthiDays": {
    "2026-10-10": 1550,
    "2026-10-11": 1150,
@@ -72,11 +72,12 @@
    "2026-12-26": 615,
    "2026-12-27": 509,
    "2026-12-28": 872,
-   "2026-12-30": 914
+   "2026-12-30": 914,
+   "2026-12-31": 498
   },
   "houthiNote": "محيَّد = قتيل أو جريح، حسب الحصيلة اليومية (24 ساعة) لمتحدث القوات المسلحة اليمنية لكل الجبهات (رقم من طرف واحد). المجموع = مجموع الأيام اللي أُعلن لها رقم؛ أيام بدون إعلان أو بحصيلة محافظة واحدة ما تنحسب.",
   "houthiUnit": "حوثي محيَّد (قتيل أو جريح)",
-  "houthiUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZk5XLVpIV2N6SlVONTZscUlNRWtteUIyVmppaUhYc2V6ZEdVNGFGQUFsR0cyR2FfN2xZM3R2Nk5sOXBDZmtrMGJNcnFWTHlkVG1hU0tB0gFUQVVfeXFMTUNwS2FaSkxTa2ZFQWYtSF9QWDE5VzZ2QnMwaVdnYUJ2QjVvNmlET2Q1N0JSbmE4dzZ0MlFfWXg1UTRNcnpqcS00a2k2dWhNM2FqWG04?oc=5",
+  "houthiUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sX1ZDRW5BUlp1amN1ZFhtaFdLMXV1UHdXUFdZZlBURjhUenJJYnpqX2swM240NlpFT3p6T1hwWDR5OEZDYjhiVVpkYkIwajhMMUczZ1V30gFUQVVfeXFMTWduSVcxXzhHMnJldGhBbk81UVk3RGZzMnJkOG5OWGhxWmZ4dVpCeENiOU5rbkJFLTdHalFiekVFYWtoWmxEYUhaMGFIZUZjc3FEWFh1?oc=5",
   "ksaAsOf": "2026-12-26",
   "ksaDeaths": 19,
   "ksaExtra": [
@@ -179,9 +180,9 @@
   "vehicleUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPN0d4ZTRTNTdPaVZ4R3hoUWVBYWlWN2hqXzZmS01GQ0Y1S0tvVGJMVVliWDlPUlMtU2VsM2RLUnJoRFRnMXR0eVVSUno4S1ctSHVVMWtLRWtEdThWaXdoX1JVQ0RpU016VjdkQXkwSHNmNGdTaXpHWklBeGM3eFFXbDNfSV9qZUlZSUV2Q25RYXlhZU9lc184TDAxNjFBSTFYOVlPb0ZvQ0I0NlhBYktoVW11cXZVeXlfZU0xcFJZUENVNEJjb1BBTi1zZ2haaUx6YloyV3NiWG5Wai01dTdGUlRGZ2dlYlVDcHdXRnByRnpNVV91ZEduMWN2UGtKVDh6Y0x5RkN3NjhUS0pyZ1dsTDRjTG15Q1pkeU5LbW51UFlOTnBTdkx4XzhrWXRaSG9ucllXX0tZczZlbGc5NjRSRWJtN0dQaE1GZ2xPREhlMzJuOUFkVHdVcy1uTkJIY2s1YkliMzE2bGhNS0NZYVdoNWpjQXdXTVBNeS15MFY0U051T1pIdGVLYTJRdUNTMHlnWWlNSDhWR04wbDFrLTIyNkxmSGI4TnN3QUNtM05JWnlkS2QxVm16NkJmT2lXM2dxYTAza1Z4Q2p5dHZERTZ3a3NFcDdQZ2tSRGM2RzFqak5ZMkNGX21aVGljNXlnbzVtZ1N2dG55ZTNZeGFURlNmVGhiYl83SWJ3Z1V4VlJRU2pabzU2Q0oxaTRBLWJvNWtHQmJpVEFkdw?oc=5"
  },
  "status": {
-  "lastRun": "2026-12-31T16:27:00+03:00",
-  "note": "ما فيه تطورات مهمة جديدة.",
-  "added": 0
+  "lastRun": "2026-12-31T16:32:04+03:00",
+  "note": "إضافة الحصيلة اليومية للجيش اليمني ليوم الخميس دون تسجيل أي استهداف جديد للمملكة.",
+  "added": 1
  },
  "archive": [
   {
