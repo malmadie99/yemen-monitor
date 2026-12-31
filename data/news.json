@@ -1,5 +1,18 @@
 [
  {
+  "ts": "2026-12-31T23:59:00+03:00",
+  "region": "ksa",
+  "type": "official",
+  "kind": "intercept",
+  "source": "تحالف دعم الشرعية عبر جريدة الرياض",
+  "title": "المملكة: اعتراض وتدمير صاروخ كروز ومسيّرتين وزورق مفخخ، ليل الخميس",
+  "summary": "أعلن تحالف دعم الشرعية اعتراض وتدمير صاروخ كروز وطائرتين مسيّرتين بالإضافة إلى زورق مفخخ أطلقتها الميليشيات الحوثية.",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3czZPQjdLdXBmM0U5ZkpRUXNvMjA2Y2x2TjJnZ2xaNTBsN0Vud1JIZW1SU1o1OFVleGpmNkxtY0xhSFJYOXc?oc=5",
+  "missiles": 1,
+  "drones": 2,
+  "id": "2026-12-31-int-1ofvlegpmnkxty0xhsfjyoxc"
+ },
+ {
   "ts": "2026-12-31T16:23:00+03:00",
   "region": "yemen",
   "type": "report",
