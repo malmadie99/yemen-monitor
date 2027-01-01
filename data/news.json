@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2027-01-01T15:31:00+03:00",
+  "region": "yemen",
+  "type": "report",
+  "kind": "other",
+  "source": "الجيش اليمني عبر صحيفة سبق الإلكترونية",
+  "title": "اليمن: إعلان تحييد 593 حوثياً وتنفيذ أكثر من 2000 عملية، ظهر الجمعة",
+  "summary": "أعلن الجيش اليمني تحييد 593 عنصراً حوثياً وتنفيد 2101 عملية استهداف، حسب الجيش اليمني.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZREJGQkdTRmhKMzFrTEcxcTJwQ0oyeTZSRVdPNGtrSHIxbmF3MC14TUFoMl9iOG9GcEJiUUVhd2tSaXR5eHlz?oc=5",
+  "id": "2027-01-01-yemen-og9gcejiuuvhd2tsaxr5ehlz"
+ },
+ {
   "ts": "2027-01-01T01:15:00+03:00",
   "region": "ksa",
   "type": "official",
