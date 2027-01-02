@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2027-01-02T07:26:00+03:00",
+  "region": "east",
+  "type": "official",
+  "kind": "other",
+  "source": "الدفاع المدني عبر صحيفة سبق",
+  "title": "حفر الباطن: الدفاع المدني يطلق إنذاراً مبكراً، صباح السبت",
+  "summary": "أطلق الدفاع المدني تنبيهاً وإنذاراً في محافظة حفر الباطن بالمنطقة الشرقية صباح اليوم.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mZWhZbzlEWFFURUxfWTdHMzBmV2ItUkR1SzAwUkdFYk1mTldycnV3NUpLaHYxZkdHYWRYWGFKaDFCdDNsSlkw?oc=5",
+  "id": "2027-01-02-east-zkdhywrywgfkadfcddnsslkw"
+ },
+ {
   "ts": "2027-01-02T04:39:00+03:00",
   "region": "ksa",
   "type": "report",
