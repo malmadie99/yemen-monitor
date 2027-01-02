@@ -1,5 +1,16 @@
 [
  {
+  "ts": "2027-01-02T15:43:00+03:00",
+  "region": "yemen",
+  "type": "report",
+  "kind": "other",
+  "source": "الجيش اليمني عبر جريدة الرياض",
+  "title": "اليمن: إعلان تحييد 829 حوثياً وتدمير 187 آلية، بعد ظهر السبت",
+  "summary": "أعلن الجيش اليمني عن تحييد 829 عنصراً حوثياً وتدمير وإعطاب 187 معدة قتالية ضمن عملية «فجر اليمن»، حسب الجيش اليمني.",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tUDR6WFRYNHFrcXk1dkFVMEtkS2h5NFl4WjBhSnVYSXdKRWZzYk9CaHNoVDlyQWdidGk5N045ZFJrMEIyWHE4?oc=5",
+  "id": "2027-01-02-yemen-qwdidgk5n045zfjrmeiywhe4"
+ },
+ {
   "ts": "2027-01-02T12:30:00+03:00",
   "region": "ksa",
   "type": "official",
